@@ -43,6 +43,7 @@ Financial domain literature consistently demonstrates that interaction ratios ou
 
 * **Loan-to-Income Ratio (LTI):**
   $$\text{LTI} = \frac{\text{loan\_amount\_requested}}{\text{annual\_income}}$$
+  $$\text{LTI} = \frac{\text{loan\_amount\_requested}}{\text{annual\_income}}$$
   Measures immediate repayment burden relative to gross earning capacity.
 * **Estimated Total Debt Burden:**
   $$\text{Total Debt Load} = (\text{annual\_income} \times \text{debt\_to\_income\_ratio}) + \text{loan\_amount\_requested}$$
