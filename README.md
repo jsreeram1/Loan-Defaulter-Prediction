@@ -42,21 +42,15 @@ Credit risk assessment and loan default prediction are critical binary classific
 Financial domain literature consistently demonstrates that interaction ratios outperform raw features in credit default modeling:
 
 * **Loan-to-Income Ratio (LTI):**
-  * **Loan-to-Income Ratio (LTI):** `LTI = loan_amount_requested / annual_income`
-  * **Loan-to-Income Ratio (LTI):**
-
-$$
-\text{LTI} = \frac{\text{loan\_amount\_requested}}{\text{annual\_income}}
-$$
-  
+  * **Loan-to-Income Ratio (LTI):** `LTI = loan_amount_requested / annual_income`  
   Measures immediate repayment burden relative to gross earning capacity.
 * **Estimated Total Debt Burden:**
-  $$\text{Total Debt Load} = (\text{annual\_income} \times \text{debt\_to\_income\_ratio}) + \text{loan\_amount\_requested}$$
+  * **Estimated Total Debt Burden:** `Total Debt Load = (annual_income * debt_to_income_ratio) + loan_amount_requested`
   Captures combined existing debt obligations plus the new requested facility.
 * **Credit Score Risk Tiers (Binning / Weight of Evidence):**
   Grouping continuous `credit_score` values into risk bands or applying **Weight of Evidence (WoE)** transformations—an industry standard in banking scorecards—improves interpretability and monotonic risk capture.
 * **Income per Existing Loan:**
-  $$\text{Income per Loan} = \frac{\text{annual\_income}}{\max(0, \text{number\_of\_existing\_loans}) + 1}$$
+  * **Income per Existing Loan:** `Income per Loan = annual_income / (max(0, number_of_existing_loans) + 1)`
   Adjusts income capacity by existing credit line count.
 
 ---
