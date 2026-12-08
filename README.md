@@ -95,3 +95,12 @@ Accuracy is misleading for loan default prediction (e.g., a naive model predicti
 * **Sprint 6:** Documentation - Model explainability (SHAP summary & force plots) and final deployment/reporting.
 
 ---
+
+## 4. Exploratory Data Analysis (EDA) Findings
+
+### Key Data Quality & Distribution Insights
+* **Dataset Completeness:** 1,000 rows and 8 columns with zero duplicate records.
+* **Synthetic Anomaly Rectified:** `number_of_existing_loans` contained negative and continuous float values (Gaussian noise centered near `0`); values were clipped at `0` and rounded to whole integers.
+* **Primary Numeric Predictors:** `credit_score` (`+0.35` correlation), `debt_to_income_ratio` (`-0.28`), and `annual_income` (`+0.24`) show the strongest separation between non-defaulters (`0`) and defaulters (`1`).
+* **Primary Categorical Predictor:** `employment_status` exhibits sharp default rate variation, with `Employed` applicants showing the highest default rate (~23%–24%) compared to `Self-employed` (~10%), `Unemployed` (~7.5%), and `Other` (~5%).
+* **Skewness & Multicollinearity:** `annual_income` and `loan_amount_requested` are heavily right-skewed with upper-tail outliers, warranting `RobustScaler` or log transformations in Sprint 3. No severe multicollinearity exists between predictors (all pairwise $|r| < 0.50$).
