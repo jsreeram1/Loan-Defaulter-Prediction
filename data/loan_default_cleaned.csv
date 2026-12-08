@@ -1,0 +1,1001 @@
+annual_income,employment_status,credit_score,debt_to_income_ratio,number_of_existing_loans,loan_amount_requested,loan_purpose,loan_default
+104768.76,Self-employed,474.48,0.451,0,51369.18,Home Improvement,0
+117109.82,Employed,484.18,0.269,0,13408.09,Medical Expenses,1
+129661.99,Employed,481.25,0.297,1,34892.23,Business,0
+97293.68,Employed,504.26,0.493,1,24542.44,Major Purchase,0
+28046.52,Employed,501.61,0.466,0,9204.58,Debt Consolidation,0
+93830.42,Employed,475.32,0.166,0,41404.46,Major Purchase,0
+77163.95,Employed,511.24,0.128,0,4609.62,Debt Consolidation,0
+195051.11,Employed,520.89,0.128,2,15965.78,Major Purchase,0
+48904.85,Unemployed,467.61,0.197,0,8968.68,Major Purchase,0
+191982.28,Employed,500.0,0.0438,2,19601.4,Major Purchase,0
+44294.26,Employed,497.56,0.178,0,13021.01,Home Improvement,0
+25392.77,Unemployed,454.57,0.564,0,8452.93,Business,0
+65772.76,Employed,538.07,0.0756,0,5329.64,Home Improvement,1
+75529.34,Self-employed,514.5,0.126,0,22959.86,Debt Consolidation,0
+58045.64,Employed,468.95,0.775,2,49633.21,Debt Consolidation,0
+19956.58,Employed,405.94,0.362,0,2466.28,Debt Consolidation,0
+193688.15,Employed,487.26,0.141,0,24191.2,Home Improvement,1
+51451.58,Employed,502.73,0.0933,0,13701.5,Major Purchase,1
+56505.04,Employed,476.02,0.413,0,20353.4,Home Improvement,0
+79669.4,Employed,481.1,0.282,0,22519.41,Debt Consolidation,0
+79942.04,Employed,528.89,0.348,0,18222.95,Home Improvement,1
+143025.71,Employed,496.16,0.281,0,14315.62,Major Purchase,1
+97801.55,Employed,490.04,0.324,0,12294.41,Business,0
+95615.56,Employed,431.04,0.226,1,5231.64,Home Improvement,0
+62119.4,Employed,520.58,0.0665,0,6189.51,Home Improvement,1
+120216.28,Employed,461.14,0.455,1,45957.97,Debt Consolidation,0
+51885.93,Employed,427.68,0.203,1,4071.23,Other,0
+396485.43,Employed,484.98,0.0707,1,23458.17,Debt Consolidation,1
+65014.61,Self-employed,368.75,0.454,0,16907.18,Debt Consolidation,0
+56281.56,Employed,455.89,0.0752,0,5713.03,Major Purchase,0
+73579.33,Employed,459.45,0.105,0,6596.11,Home Improvement,0
+114339.29,Employed,535.75,0.213,1,34679.27,Debt Consolidation,0
+45522.35,Self-employed,435.63,0.602,0,26543.3,Business,0
+79705.51,Employed,444.62,0.318,1,13246.51,Home Improvement,0
+36876.53,Unemployed,379.79,0.642,0,6843.36,Other,0
+115123.94,Employed,521.58,0.122,0,24934.9,Debt Consolidation,0
+59918.98,Employed,464.02,0.396,2,9831.14,Medical Expenses,0
+57417.67,Employed,459.13,0.209,1,12671.12,Debt Consolidation,0
+74038.86,Employed,501.79,0.09,0,6958.47,Business,1
+95198.45,Employed,468.08,0.282,0,29537.84,Major Purchase,0
+103784.71,Unemployed,456.46,0.192,0,23404.27,Debt Consolidation,0
+39116.28,Employed,501.9,0.292,0,3154.36,Home Improvement,0
+56554.19,Employed,515.47,0.476,2,25299.37,Debt Consolidation,0
+102685.86,Employed,511.12,0.0294,0,13000.63,Major Purchase,0
+38519.98,Employed,407.68,0.445,1,6396.67,Major Purchase,0
+33026.73,Employed,472.51,0.314,0,10737.75,Debt Consolidation,0
+191670.5,Employed,505.58,0.222,1,40306.62,Debt Consolidation,0
+70082.08,Employed,468.24,0.161,0,3414.25,Debt Consolidation,0
+49107.12,Employed,488.33,0.362,0,28194.89,Home Improvement,0
+82045.91,Employed,491.21,0.283,0,13361.8,Debt Consolidation,0
+60732.57,Employed,418.47,0.165,0,9025.38,Major Purchase,0
+110063.31,Employed,513.77,0.137,2,16832.48,Home Improvement,0
+99418.18,Employed,476.09,0.509,0,36875.09,Debt Consolidation,0
+245504.89,Employed,541.01,0.224,0,50567.31,Debt Consolidation,1
+91848.93,Employed,450.95,0.488,1,18210.86,Business,0
+116980.04,Employed,532.14,0.107,0,30422.94,Home Improvement,1
+49682.88,Employed,523.05,0.0876,0,4743.57,Debt Consolidation,1
+81958.35,Employed,487.59,0.198,0,12035.97,Home Improvement,1
+59456.91,Unemployed,457.72,0.468,0,14037.91,Major Purchase,0
+257180.84,Self-employed,478.01,0.157,2,17940.48,Debt Consolidation,0
+75633.75,Employed,486.09,0.119,0,21882.72,Major Purchase,0
+119010.59,Employed,475.98,0.31,2,6582.57,Debt Consolidation,0
+102932.46,Other,467.94,0.405,1,12661.18,Home Improvement,0
+41020.18,Employed,439.95,0.388,0,7008.86,Home Improvement,0
+76366.24,Employed,510.77,0.236,0,27499.54,Debt Consolidation,0
+87858.1,Employed,529.14,0.292,1,29074.53,Debt Consolidation,0
+42373.29,Employed,462.6,0.332,1,17406.78,Business,0
+57704.02,Employed,426.39,0.774,1,22939.6,Home Improvement,0
+85425.73,Employed,468.65,0.399,1,25502.81,Medical Expenses,0
+144966.06,Employed,463.29,0.362,1,13754.49,Home Improvement,0
+112192.41,Employed,479.04,0.198,0,20775.15,Major Purchase,0
+23517.99,Unemployed,481.98,0.344,1,4714.04,Major Purchase,0
+81838.21,Unemployed,515.59,0.0683,0,16781.45,Medical Expenses,0
+165057.66,Employed,421.76,0.337,2,41226.73,Debt Consolidation,0
+39474.51,Employed,474.99,0.472,0,22492.79,Debt Consolidation,0
+126895.68,Employed,500.64,0.223,1,28293.36,Debt Consolidation,0
+146671.3,Employed,398.45,0.537,1,102457.0,Debt Consolidation,0
+51924.69,Unemployed,430.51,0.473,0,5186.17,Major Purchase,0
+78916.98,Self-employed,461.38,0.399,0,11842.9,Home Improvement,0
+37259.19,Self-employed,513.09,0.18,1,5287.01,Business,0
+152139.75,Employed,518.08,0.353,0,104095.26,Debt Consolidation,1
+87365.67,Employed,522.49,0.132,0,16928.82,Business,1
+53760.66,Self-employed,443.36,0.288,1,11689.87,Major Purchase,0
+89558.48,Employed,488.58,0.262,0,19762.69,Medical Expenses,0
+49999.78,Self-employed,483.63,0.785,0,101338.48,Business,0
+154091.1,Employed,535.51,0.313,1,54113.97,Debt Consolidation,0
+111775.8,Self-employed,419.35,0.38,1,21282.59,Debt Consolidation,0
+84622.65,Employed,460.57,0.434,0,8657.57,Home Improvement,1
+184581.68,Employed,515.6,0.142,1,23571.77,Home Improvement,0
+75832.69,Employed,486.4,0.116,0,4084.28,Other,0
+114969.14,Employed,511.5,0.296,0,17077.4,Major Purchase,1
+67900.08,Self-employed,452.86,0.175,0,9452.5,Other,1
+201482.36,Employed,492.22,0.152,0,29152.58,Home Improvement,1
+48716.48,Employed,387.89,0.463,0,6838.08,Major Purchase,0
+35085.44,Unemployed,447.42,0.621,0,31936.55,Home Improvement,0
+113627.62,Employed,498.09,0.22,0,7697.03,Major Purchase,1
+148844.65,Employed,448.44,0.191,0,22709.76,Debt Consolidation,0
+27958.93,Self-employed,420.26,0.648,0,7210.54,Other,0
+157785.57,Employed,472.67,0.277,0,57276.63,Debt Consolidation,0
+71948.94,Employed,519.08,0.332,0,25625.81,Home Improvement,0
+107608.01,Employed,541.05,0.0674,0,23331.32,Debt Consolidation,1
+124739.51,Employed,511.02,0.402,0,93188.09,Medical Expenses,0
+87079.09,Employed,467.27,0.712,2,39929.25,Home Improvement,0
+83551.83,Employed,520.9,0.395,0,13156.8,Business,1
+69058.02,Employed,522.91,0.31,0,9219.19,Major Purchase,1
+25023.12,Self-employed,380.72,0.492,0,3349.22,Home Improvement,0
+67527.89,Self-employed,473.82,0.373,0,6892.96,Home Improvement,0
+81885.75,Employed,484.0,0.238,1,10392.22,Debt Consolidation,0
+98872.39,Employed,497.95,0.0897,0,19127.33,Other,0
+52875.43,Self-employed,487.73,0.304,0,24395.79,Debt Consolidation,0
+41639.29,Employed,460.28,0.31,0,5053.72,Medical Expenses,1
+122112.14,Employed,528.9,0.186,1,16731.5,Medical Expenses,0
+32167.08,Employed,389.86,0.445,2,3639.27,Medical Expenses,0
+72731.85,Unemployed,438.75,0.284,0,20134.19,Debt Consolidation,0
+98434.66,Employed,491.77,0.117,1,10679.71,Home Improvement,0
+79140.41,Employed,515.69,0.536,0,125597.84,Home Improvement,0
+47326.19,Employed,463.39,0.22,1,5685.53,Home Improvement,1
+142652.96,Employed,442.27,0.456,2,21591.7,Medical Expenses,1
+93064.42,Employed,473.61,0.646,0,40847.01,Major Purchase,0
+61983.34,Unemployed,510.34,0.375,0,16555.93,Debt Consolidation,0
+125053.3,Employed,493.28,0.312,0,32381.3,Business,0
+81564.02,Employed,464.68,0.349,0,13112.98,Medical Expenses,0
+125860.33,Employed,503.16,0.217,0,28363.72,Home Improvement,0
+76444.75,Employed,488.85,0.148,1,22292.9,Debt Consolidation,0
+149477.64,Employed,456.03,0.227,0,80451.49,Major Purchase,0
+82878.0,Employed,386.89,0.298,0,15812.38,Debt Consolidation,0
+68154.62,Employed,479.72,0.125,0,6917.24,Debt Consolidation,1
+131636.64,Employed,499.5,0.153,0,18468.91,Medical Expenses,0
+39086.63,Self-employed,382.6,0.514,0,15256.59,Debt Consolidation,0
+78902.84,Self-employed,510.97,0.0602,0,17351.86,Major Purchase,0
+62073.13,Employed,416.52,0.288,0,11196.34,Major Purchase,0
+76662.97,Employed,499.87,0.242,0,28015.21,Debt Consolidation,0
+46514.93,Employed,433.74,0.146,0,2668.96,Business,0
+73485.5,Employed,513.38,0.385,0,16813.42,Debt Consolidation,0
+69030.48,Employed,425.74,0.117,1,4621.25,Major Purchase,0
+407722.16,Employed,523.36,0.0896,1,101640.92,Debt Consolidation,0
+86009.34,Employed,491.06,0.225,0,22728.2,Debt Consolidation,0
+75189.69,Unemployed,446.2,0.366,0,30085.92,Major Purchase,0
+100573.46,Employed,471.22,0.414,2,18424.11,Business,0
+52961.75,Self-employed,444.66,0.361,1,6864.06,Medical Expenses,0
+159267.34,Employed,536.56,0.387,0,77374.49,Debt Consolidation,0
+93803.56,Employed,460.24,0.167,0,32459.31,Debt Consolidation,0
+64616.91,Employed,516.16,0.374,0,9667.77,Major Purchase,0
+121667.32,Employed,456.62,0.227,1,9020.3,Home Improvement,0
+113839.25,Employed,526.03,0.0649,0,58627.62,Home Improvement,0
+58854.26,Employed,493.91,0.295,0,18586.99,Medical Expenses,0
+99132.4,Employed,499.68,0.181,0,9046.85,Major Purchase,0
+33937.44,Self-employed,447.45,0.42,0,5595.44,Debt Consolidation,0
+76576.33,Employed,478.07,0.348,0,19168.38,Debt Consolidation,0
+79757.65,Self-employed,473.42,0.3,1,16022.9,Business,0
+46128.57,Employed,465.05,0.417,0,8277.14,Debt Consolidation,0
+53558.02,Employed,377.8,0.521,2,10689.8,Debt Consolidation,0
+54451.0,Self-employed,395.5,0.754,0,24949.24,Other,0
+143209.0,Employed,519.25,0.304,1,64369.72,Medical Expenses,0
+63896.63,Employed,486.42,0.372,1,9806.59,Business,0
+25801.24,Self-employed,408.02,0.321,0,4405.65,Debt Consolidation,0
+82328.1,Employed,504.45,0.195,1,19420.62,Major Purchase,0
+46759.12,Self-employed,431.82,0.623,1,9930.82,Debt Consolidation,0
+49701.65,Self-employed,491.95,0.11,1,4280.74,Major Purchase,0
+66186.75,Employed,501.17,0.0688,0,6452.73,Home Improvement,0
+297179.25,Employed,470.45,0.0416,0,23416.19,Home Improvement,1
+158748.17,Employed,504.1,0.163,2,17513.2,Major Purchase,1
+100207.33,Employed,515.42,0.305,0,28545.11,Debt Consolidation,0
+77023.91,Employed,522.35,0.01,0,2401.39,Major Purchase,1
+109204.73,Employed,451.28,0.152,0,5996.83,Home Improvement,1
+74411.81,Employed,455.43,0.289,0,27977.4,Debt Consolidation,0
+62022.62,Employed,528.63,0.0745,0,15525.48,Debt Consolidation,0
+68807.86,Employed,485.8,0.538,0,40261.25,Home Improvement,0
+61212.23,Self-employed,497.97,0.293,0,15034.19,Debt Consolidation,0
+53749.62,Self-employed,404.57,0.5,0,8450.68,Debt Consolidation,0
+31189.29,Employed,436.66,0.505,0,21421.62,Home Improvement,0
+24703.54,Unemployed,362.28,0.735,0,3444.42,Other,0
+74420.53,Employed,454.32,0.299,0,7189.82,Medical Expenses,1
+79191.65,Employed,515.55,0.0828,1,7970.95,Major Purchase,0
+77494.98,Unemployed,411.24,0.709,0,96754.28,Debt Consolidation,0
+231085.65,Employed,538.7,0.0342,0,33728.51,Home Improvement,0
+142109.54,Employed,532.71,0.0562,0,13860.69,Major Purchase,0
+77776.83,Employed,478.99,0.231,0,17075.32,Debt Consolidation,0
+115944.9,Self-employed,527.23,0.475,0,58215.3,Debt Consolidation,0
+45365.91,Employed,419.9,0.225,1,3593.85,Other,1
+121330.3,Self-employed,513.25,0.122,0,51675.24,Debt Consolidation,0
+33368.33,Employed,484.05,0.592,0,15778.76,Business,0
+103653.0,Employed,489.96,0.151,2,9276.55,Home Improvement,1
+51499.28,Self-employed,480.64,0.169,0,8918.92,Debt Consolidation,0
+260632.91,Employed,543.42,0.081,0,91542.5,Home Improvement,0
+39830.98,Other,455.36,0.305,0,11190.54,Major Purchase,0
+76994.02,Employed,476.44,0.271,0,16877.91,Business,0
+93147.66,Unemployed,535.69,0.472,1,37142.01,Debt Consolidation,0
+77283.65,Unemployed,402.79,0.664,1,45647.45,Medical Expenses,0
+93471.62,Employed,462.32,0.2,1,16813.15,Business,0
+58593.49,Unemployed,465.51,0.579,1,29938.76,Home Improvement,0
+163978.6,Employed,470.76,0.308,1,12556.24,Debt Consolidation,0
+37255.08,Employed,466.54,0.395,2,8799.29,Other,0
+54168.42,Employed,494.64,0.449,0,24740.01,Debt Consolidation,0
+142349.88,Employed,549.01,0.0823,0,58918.01,Debt Consolidation,0
+43188.36,Employed,460.74,0.227,0,6912.48,Home Improvement,0
+130786.77,Employed,435.62,0.306,1,45209.51,Debt Consolidation,0
+124301.85,Employed,489.77,0.107,0,25758.02,Debt Consolidation,0
+139853.54,Employed,446.26,0.162,0,30283.76,Debt Consolidation,0
+109616.19,Employed,496.95,0.21,0,23076.89,Debt Consolidation,0
+37369.08,Self-employed,401.65,0.459,0,2882.27,Business,0
+67437.16,Employed,463.78,0.492,1,16345.22,Debt Consolidation,0
+127202.76,Employed,539.84,0.0588,0,24533.84,Debt Consolidation,1
+117953.42,Employed,503.63,0.0631,0,14288.29,Medical Expenses,1
+189459.82,Employed,520.14,0.106,1,35875.1,Debt Consolidation,0
+65295.35,Employed,429.65,0.182,2,4441.17,Medical Expenses,0
+59302.09,Employed,492.02,0.368,1,18979.1,Major Purchase,0
+37141.76,Employed,450.55,0.194,0,14160.3,Debt Consolidation,0
+92180.35,Employed,440.47,0.154,1,16313.79,Other,0
+57202.77,Unemployed,506.93,0.164,0,46394.55,Debt Consolidation,0
+47915.99,Employed,435.79,0.181,0,6490.58,Business,0
+72501.67,Employed,452.95,0.452,0,16816.32,Debt Consolidation,0
+129272.87,Employed,504.41,0.16,0,9071.37,Home Improvement,1
+73917.43,Self-employed,476.41,0.358,0,46329.79,Debt Consolidation,0
+105517.54,Employed,478.45,0.262,0,25215.74,Major Purchase,0
+16068.24,Other,438.03,0.421,0,4215.69,Major Purchase,0
+54769.8,Self-employed,369.82,0.383,0,5596.19,Debt Consolidation,0
+90032.28,Employed,471.11,0.414,0,29823.58,Debt Consolidation,0
+44818.73,Unemployed,491.86,0.292,0,5520.12,Debt Consolidation,1
+156662.03,Employed,483.98,0.308,0,8230.74,Home Improvement,1
+52292.24,Unemployed,472.42,0.288,0,11446.22,Business,0
+49387.25,Self-employed,397.29,0.604,2,9648.42,Debt Consolidation,0
+118997.84,Employed,514.95,0.138,0,23691.2,Major Purchase,0
+58495.01,Employed,509.79,0.122,0,12024.56,Debt Consolidation,0
+103530.0,Employed,497.72,0.121,0,25475.25,Business,0
+47694.94,Unemployed,497.6,0.302,0,10654.3,Business,0
+66449.03,Employed,483.73,0.101,0,6401.64,Medical Expenses,0
+112779.35,Employed,508.03,0.12,1,13338.15,Home Improvement,0
+41354.48,Employed,481.28,0.124,0,5593.88,Home Improvement,0
+35055.85,Employed,509.5,0.382,1,8574.12,Debt Consolidation,1
+26033.9,Self-employed,511.32,0.224,0,6014.94,Major Purchase,1
+63123.47,Employed,486.0,0.639,1,61443.71,Home Improvement,0
+76234.39,Employed,434.76,0.0272,0,4876.22,Home Improvement,0
+85229.67,Employed,433.2,0.612,1,9725.55,Debt Consolidation,0
+110136.77,Employed,490.49,0.254,0,39657.47,Major Purchase,0
+96935.43,Employed,403.46,0.664,2,18337.93,Debt Consolidation,0
+68418.32,Employed,499.02,0.18,0,21483.96,Major Purchase,0
+75545.13,Employed,524.6,0.0817,0,10716.37,Home Improvement,1
+97231.51,Employed,512.39,0.0992,0,9754.38,Other,1
+59915.11,Employed,511.13,0.361,0,11471.72,Business,1
+98386.17,Employed,436.72,0.469,1,24457.67,Debt Consolidation,0
+110398.78,Employed,532.37,0.147,1,13472.6,Debt Consolidation,1
+65893.17,Employed,429.65,0.225,2,8057.09,Home Improvement,0
+81888.34,Employed,504.92,0.183,0,8708.65,Medical Expenses,0
+41053.53,Self-employed,491.51,0.232,0,5267.4,Other,0
+61386.98,Employed,464.88,0.346,0,11162.73,Home Improvement,1
+60312.97,Employed,464.83,0.105,0,3285.89,Business,1
+51731.8,Unemployed,511.31,0.282,0,7895.23,Major Purchase,0
+27601.37,Employed,427.27,0.207,0,940.25,Business,0
+68666.13,Employed,459.57,0.383,0,10901.84,Business,0
+73576.85,Employed,455.14,0.373,0,8839.54,Business,0
+77912.84,Employed,526.3,0.0595,0,6554.9,Business,1
+45330.85,Employed,447.95,0.181,1,5313.96,Medical Expenses,0
+56622.8,Employed,414.52,0.223,2,2016.21,Business,0
+116427.14,Employed,490.97,0.0652,1,4326.59,Major Purchase,0
+87700.84,Self-employed,461.13,0.341,0,35957.35,Debt Consolidation,0
+83084.04,Unemployed,513.28,0.19,0,24520.1,Major Purchase,0
+26814.38,Other,409.44,0.614,1,9132.79,Debt Consolidation,0
+92555.53,Self-employed,471.98,0.0193,0,3549.85,Home Improvement,1
+48998.62,Unemployed,511.35,0.465,0,93662.9,Debt Consolidation,0
+52438.36,Employed,436.99,0.237,0,6900.83,Debt Consolidation,0
+189351.8,Employed,527.25,0.103,0,51448.39,Debt Consolidation,0
+65374.23,Employed,400.86,0.358,0,6734.97,Debt Consolidation,0
+92086.6,Employed,512.76,0.0994,1,13071.35,Home Improvement,0
+63754.6,Employed,498.82,0.179,1,8209.5,Medical Expenses,1
+30582.0,Employed,441.13,0.358,0,7751.23,Home Improvement,0
+62405.7,Employed,404.7,0.263,0,6140.9,Debt Consolidation,0
+83234.9,Employed,485.85,0.394,1,26980.23,Debt Consolidation,0
+49471.89,Employed,479.85,0.246,0,2284.92,Medical Expenses,1
+58067.27,Employed,460.94,0.178,0,9306.81,Debt Consolidation,0
+142623.32,Employed,528.31,0.0849,0,41475.32,Home Improvement,0
+91108.76,Self-employed,500.91,0.17,0,20323.48,Major Purchase,0
+127713.8,Employed,402.97,0.774,2,98235.47,Home Improvement,0
+132769.5,Employed,534.77,0.133,1,5384.01,Business,1
+88037.33,Employed,427.63,0.378,3,8947.36,Home Improvement,0
+33339.33,Employed,469.85,0.378,0,25238.9,Debt Consolidation,0
+41615.11,Self-employed,484.77,0.4,0,9574.53,Business,0
+33246.82,Unemployed,509.07,0.384,0,3726.75,Major Purchase,0
+169395.23,Employed,518.25,0.259,0,47827.86,Debt Consolidation,0
+94125.14,Employed,493.03,0.197,1,11532.35,Business,0
+52985.88,Self-employed,443.16,0.415,1,10924.16,Debt Consolidation,0
+54105.09,Employed,531.13,0.363,0,52709.83,Debt Consolidation,0
+115361.82,Employed,532.14,0.136,0,28022.27,Debt Consolidation,1
+50837.61,Self-employed,515.35,0.238,0,8080.58,Debt Consolidation,0
+93907.67,Employed,458.71,0.545,0,57613.58,Medical Expenses,0
+61182.36,Employed,492.11,0.265,0,8512.94,Debt Consolidation,0
+161236.36,Employed,534.75,0.333,2,131931.61,Debt Consolidation,0
+54808.0,Employed,488.38,0.5,0,36030.53,Other,0
+137951.24,Employed,519.73,0.0768,0,38628.53,Debt Consolidation,0
+96797.43,Employed,439.54,0.254,1,14158.13,Debt Consolidation,0
+86900.69,Employed,507.56,0.131,0,34697.05,Debt Consolidation,0
+141076.43,Employed,487.72,0.308,3,15196.84,Debt Consolidation,0
+73849.68,Employed,449.41,0.638,1,19386.57,Business,0
+52437.56,Employed,471.51,0.196,0,12858.5,Major Purchase,0
+106123.58,Employed,512.18,0.32,0,37109.56,Debt Consolidation,1
+90322.22,Employed,528.96,0.0644,0,16103.68,Medical Expenses,1
+44361.65,Self-employed,479.37,0.274,0,6804.88,Home Improvement,0
+240140.08,Employed,490.49,0.208,1,38906.1,Debt Consolidation,1
+113475.26,Employed,531.3,0.215,1,21186.38,Debt Consolidation,0
+124837.52,Employed,497.2,0.285,0,19955.42,Home Improvement,0
+76810.25,Unemployed,434.76,0.466,0,28277.9,Debt Consolidation,0
+192390.94,Employed,525.78,0.434,1,63607.73,Debt Consolidation,1
+120347.68,Employed,463.82,0.353,2,21504.77,Home Improvement,0
+48036.31,Employed,522.67,0.0735,0,4186.82,Major Purchase,0
+90086.15,Other,525.02,0.102,0,14779.07,Business,0
+101902.47,Self-employed,481.33,0.228,0,8323.46,Home Improvement,1
+57411.83,Employed,437.42,0.112,0,10075.05,Debt Consolidation,0
+95840.66,Self-employed,534.88,0.127,0,31850.65,Debt Consolidation,0
+199352.11,Employed,522.43,0.0532,0,59212.38,Debt Consolidation,0
+96527.73,Employed,402.25,0.521,0,11516.45,Business,0
+197334.51,Employed,491.34,0.13,0,18475.35,Debt Consolidation,1
+51026.93,Employed,532.76,0.106,0,6067.64,Debt Consolidation,1
+65240.0,Employed,486.51,0.526,0,23900.55,Major Purchase,0
+147828.09,Employed,476.08,0.138,1,18315.16,Debt Consolidation,1
+94465.84,Employed,443.36,0.531,1,58259.52,Major Purchase,0
+57661.47,Unemployed,468.52,0.286,0,16509.17,Debt Consolidation,0
+161504.8,Employed,499.79,0.13,0,17162.02,Debt Consolidation,0
+155943.42,Employed,545.46,0.219,0,43171.41,Medical Expenses,1
+81912.49,Employed,534.72,0.036,0,8554.01,Home Improvement,1
+93528.63,Employed,474.99,0.387,1,13722.81,Debt Consolidation,0
+71190.61,Employed,506.93,0.315,0,8224.21,Major Purchase,1
+65118.2,Self-employed,467.68,0.31,0,23496.57,Debt Consolidation,0
+42348.94,Self-employed,492.79,0.308,0,13010.73,Debt Consolidation,0
+191130.64,Employed,531.87,0.214,0,99589.46,Debt Consolidation,0
+47415.44,Self-employed,455.22,0.146,0,1965.6,Medical Expenses,0
+42684.51,Employed,474.6,0.248,0,21270.35,Medical Expenses,0
+133315.09,Employed,521.13,0.0495,0,7817.9,Major Purchase,1
+83191.7,Employed,482.9,0.377,0,8914.62,Debt Consolidation,0
+98575.5,Self-employed,501.2,0.321,1,8563.65,Major Purchase,0
+85073.76,Self-employed,475.66,0.18,1,5882.14,Business,1
+111253.91,Employed,491.11,0.188,2,12935.94,Debt Consolidation,0
+93445.39,Employed,503.09,0.406,2,14561.3,Debt Consolidation,0
+110447.46,Employed,499.92,0.158,1,29737.06,Debt Consolidation,0
+81421.78,Employed,411.5,0.41,0,34424.33,Business,0
+103525.28,Employed,443.06,0.758,1,51474.75,Home Improvement,0
+209388.48,Employed,527.71,0.388,2,83159.74,Debt Consolidation,0
+62425.44,Employed,495.93,0.164,0,16851.59,Debt Consolidation,0
+73383.07,Employed,514.46,0.159,0,12768.39,Debt Consolidation,1
+209173.45,Employed,540.05,0.172,0,25971.18,Business,1
+84169.21,Employed,425.56,0.411,1,14950.29,Home Improvement,0
+215648.97,Employed,538.21,0.169,1,78688.41,Debt Consolidation,0
+143965.97,Unemployed,478.04,0.39,2,38877.06,Major Purchase,0
+59087.74,Self-employed,432.66,0.398,0,5069.07,Home Improvement,1
+42466.03,Unemployed,469.23,0.277,1,4334.49,Major Purchase,0
+75133.67,Unemployed,415.59,0.31,0,12840.88,Other,0
+199083.96,Employed,501.89,0.247,1,66541.72,Debt Consolidation,0
+136606.02,Employed,517.81,0.11,1,13051.47,Debt Consolidation,1
+42434.02,Employed,431.15,0.566,0,21046.69,Debt Consolidation,0
+52514.12,Employed,499.61,0.425,0,15452.54,Debt Consolidation,0
+149736.85,Employed,517.44,0.439,0,55056.69,Debt Consolidation,0
+140833.51,Employed,526.26,0.0935,0,36731.07,Debt Consolidation,1
+50514.75,Employed,483.76,0.545,2,6315.55,Home Improvement,0
+73429.86,Employed,481.38,0.457,0,88741.89,Medical Expenses,0
+96111.38,Employed,521.73,0.0985,0,13191.36,Debt Consolidation,0
+104781.81,Employed,476.02,0.372,1,13940.76,Major Purchase,1
+133982.03,Employed,471.94,0.261,0,32003.86,Other,0
+76598.54,Self-employed,363.7,0.42,1,21067.11,Debt Consolidation,0
+85525.67,Employed,471.59,0.336,1,68802.37,Major Purchase,0
+151174.92,Employed,502.85,0.151,2,12420.67,Major Purchase,1
+31153.07,Employed,500.19,0.28,0,8892.76,Debt Consolidation,0
+69502.95,Unemployed,501.09,0.568,0,130387.46,Debt Consolidation,0
+86321.13,Employed,448.7,0.128,0,8385.89,Major Purchase,0
+52935.95,Employed,475.74,0.334,0,17424.05,Major Purchase,0
+39948.03,Employed,447.96,0.432,0,4426.71,Business,0
+38995.78,Employed,486.24,0.263,0,12891.25,Medical Expenses,0
+60092.37,Employed,490.54,0.233,1,13621.97,Debt Consolidation,0
+78569.74,Employed,518.34,0.0252,0,16827.58,Debt Consolidation,1
+72643.05,Employed,530.77,0.26,1,11581.26,Business,1
+48132.53,Employed,451.51,0.4,0,7008.41,Debt Consolidation,0
+34809.61,Employed,483.16,0.429,0,14948.05,Home Improvement,1
+57259.92,Employed,467.45,0.201,0,17773.56,Home Improvement,0
+41951.64,Self-employed,395.64,0.251,0,7945.9,Home Improvement,0
+72008.03,Self-employed,499.47,0.305,0,7714.99,Major Purchase,0
+75521.34,Employed,500.45,0.193,1,22901.92,Medical Expenses,0
+107172.96,Self-employed,502.25,0.25,1,19066.88,Home Improvement,0
+64275.15,Employed,417.01,0.418,1,22529.6,Debt Consolidation,0
+129055.52,Employed,506.78,0.397,2,27657.36,Debt Consolidation,0
+79385.61,Employed,466.06,0.382,0,30627.73,Debt Consolidation,0
+58462.92,Employed,500.88,0.0415,0,8021.79,Other,0
+71299.28,Employed,528.05,0.298,1,43029.86,Home Improvement,1
+52079.85,Employed,444.2,0.175,1,3464.29,Business,0
+127654.53,Employed,457.06,0.211,0,37118.38,Home Improvement,0
+151040.29,Employed,511.11,0.258,0,28564.07,Medical Expenses,0
+79047.87,Self-employed,449.66,0.393,0,17813.21,Debt Consolidation,1
+129613.93,Employed,495.7,0.07,1,11770.22,Debt Consolidation,0
+148705.87,Employed,540.76,0.0512,0,6144.72,Other,1
+119714.92,Employed,530.6,0.166,1,22994.2,Debt Consolidation,1
+28665.54,Employed,479.04,0.628,1,21994.54,Debt Consolidation,0
+184669.58,Employed,537.32,0.00467,0,7703.59,Major Purchase,1
+100902.97,Employed,527.04,0.0666,0,12930.18,Debt Consolidation,0
+173980.28,Employed,502.73,0.24,1,25340.58,Debt Consolidation,0
+60405.21,Unemployed,478.22,0.247,0,23593.44,Other,0
+55313.62,Employed,476.16,0.279,0,32110.52,Debt Consolidation,0
+33302.09,Employed,502.32,0.369,0,12753.1,Other,1
+49530.74,Self-employed,512.2,0.225,1,8890.79,Business,0
+19529.55,Unemployed,449.49,0.534,0,3234.5,Debt Consolidation,0
+76386.82,Self-employed,484.67,0.365,0,11379.51,Medical Expenses,0
+96373.21,Employed,512.71,0.104,0,12496.81,Major Purchase,1
+131070.83,Employed,457.92,0.459,1,18667.95,Debt Consolidation,0
+28872.88,Employed,482.52,0.183,0,3991.67,Medical Expenses,0
+47997.9,Employed,487.15,0.112,0,6959.51,Other,0
+90481.71,Employed,509.73,0.045,0,7466.04,Other,0
+51289.37,Unemployed,478.11,0.191,0,8052.87,Debt Consolidation,0
+200816.59,Employed,514.52,0.255,0,49066.86,Debt Consolidation,1
+126052.67,Other,424.67,0.57,0,12687.77,Business,0
+316786.44,Employed,509.37,0.0682,1,27301.32,Home Improvement,1
+40126.7,Employed,427.69,0.232,0,6303.76,Home Improvement,0
+49432.96,Employed,512.8,0.294,0,8477.8,Home Improvement,0
+108901.3,Employed,463.97,0.316,0,6392.75,Major Purchase,0
+47128.13,Other,494.51,0.419,0,49116.7,Medical Expenses,0
+59312.35,Employed,465.38,0.195,1,7743.91,Business,0
+113934.06,Employed,515.64,0.0677,1,4445.85,Other,1
+161032.14,Employed,459.61,0.0795,1,15480.79,Major Purchase,0
+73738.87,Employed,477.29,0.109,0,8428.58,Major Purchase,0
+76648.56,Employed,523.68,0.184,0,20164.46,Major Purchase,0
+72122.25,Employed,533.37,0.142,0,7989.68,Home Improvement,0
+107642.34,Employed,478.39,0.549,0,90601.06,Debt Consolidation,0
+151638.41,Employed,482.61,0.371,0,26607.39,Home Improvement,0
+57415.42,Self-employed,493.5,0.171,0,7722.08,Business,0
+110767.67,Self-employed,434.29,0.203,0,14817.42,Debt Consolidation,0
+99994.03,Employed,521.04,0.289,2,17801.6,Debt Consolidation,1
+46969.3,Employed,463.26,0.555,0,10994.22,Medical Expenses,0
+96923.64,Employed,519.21,0.145,0,25862.03,Debt Consolidation,0
+46593.43,Employed,478.48,0.368,1,17135.97,Debt Consolidation,0
+93744.74,Employed,527.61,0.173,0,12902.88,Debt Consolidation,1
+36560.17,Unemployed,473.91,0.255,0,4683.89,Home Improvement,0
+103772.66,Employed,516.28,0.0959,0,13345.53,Medical Expenses,0
+66668.44,Self-employed,377.55,0.492,0,13221.77,Major Purchase,0
+43014.71,Unemployed,380.14,0.399,2,16255.65,Medical Expenses,0
+132695.34,Employed,499.54,0.427,0,69351.46,Home Improvement,0
+194505.67,Employed,521.14,0.163,0,103816.03,Debt Consolidation,0
+74631.29,Self-employed,475.11,0.248,2,11926.62,Business,0
+35224.26,Self-employed,441.96,0.126,0,2342.62,Business,0
+91479.63,Employed,541.19,0.119,0,8731.53,Debt Consolidation,1
+113307.17,Employed,529.79,0.136,1,14869.42,Home Improvement,0
+47795.84,Employed,439.83,0.596,0,11802.67,Home Improvement,0
+35145.46,Employed,468.49,0.395,0,14719.21,Major Purchase,0
+65814.78,Self-employed,493.76,0.394,1,15036.31,Debt Consolidation,0
+71569.0,Employed,447.72,0.132,0,8516.05,Business,1
+119956.77,Employed,470.37,0.409,0,47314.24,Debt Consolidation,0
+110605.44,Other,510.66,0.497,0,51293.61,Debt Consolidation,0
+65145.44,Employed,482.59,0.344,0,12492.28,Home Improvement,0
+56303.37,Employed,443.13,0.503,1,66790.34,Business,0
+65064.85,Employed,419.52,0.376,0,10376.5,Major Purchase,0
+45508.41,Employed,451.58,0.175,0,7405.47,Other,0
+302983.83,Employed,521.89,0.18,1,37124.99,Home Improvement,1
+94498.84,Self-employed,520.5,0.0365,0,4782.47,Debt Consolidation,1
+26051.16,Employed,390.31,0.417,0,1293.82,Medical Expenses,0
+171047.55,Employed,510.39,0.173,0,31146.22,Home Improvement,1
+49810.82,Employed,377.17,0.272,0,7627.27,Major Purchase,0
+89468.73,Employed,520.21,0.411,0,26489.79,Business,0
+109431.07,Employed,486.08,0.345,0,35442.71,Major Purchase,0
+75346.49,Self-employed,544.91,0.237,0,20574.82,Home Improvement,1
+23374.33,Self-employed,439.46,0.495,0,2366.56,Other,0
+28094.49,Employed,432.81,0.505,0,4171.19,Major Purchase,0
+141363.32,Self-employed,531.81,0.119,1,46985.58,Home Improvement,0
+495096.32,Employed,519.2,0.0476,2,74705.28,Major Purchase,0
+55457.8,Employed,478.36,0.45,1,23056.73,Debt Consolidation,0
+34619.35,Employed,478.34,0.316,0,15081.47,Other,0
+35417.47,Employed,467.95,0.42,0,6202.67,Home Improvement,0
+37708.08,Employed,445.29,0.253,0,4324.45,Business,0
+55271.17,Employed,445.35,0.204,0,5210.51,Business,0
+93948.27,Self-employed,492.06,0.106,1,17931.96,Debt Consolidation,0
+39102.22,Unemployed,409.3,0.569,0,19169.6,Debt Consolidation,0
+29587.0,Employed,471.78,0.0926,0,1321.86,Major Purchase,0
+63515.1,Employed,502.48,0.0672,0,5452.92,Other,1
+150235.43,Employed,511.03,0.0836,0,8993.35,Debt Consolidation,1
+108369.2,Employed,461.05,0.526,1,27523.36,Home Improvement,0
+94316.36,Employed,428.35,0.585,0,59525.57,Debt Consolidation,0
+225619.04,Employed,461.93,0.229,1,40203.5,Other,1
+64718.44,Unemployed,441.1,0.111,0,5218.25,Debt Consolidation,0
+41594.69,Employed,424.97,0.7,0,21983.75,Debt Consolidation,0
+55112.46,Employed,386.66,0.548,0,11446.63,Home Improvement,0
+61274.68,Self-employed,469.01,0.0592,0,7664.57,Business,0
+67384.48,Employed,481.15,0.207,2,13006.5,Home Improvement,0
+51393.5,Employed,513.54,0.436,0,31373.97,Debt Consolidation,1
+66222.17,Self-employed,513.15,0.101,0,4012.24,Debt Consolidation,1
+109880.8,Self-employed,405.76,0.372,0,38243.67,Home Improvement,0
+186740.67,Employed,530.84,0.0995,3,10502.98,Business,0
+185956.94,Employed,512.85,0.197,0,37047.07,Major Purchase,0
+145481.27,Employed,483.81,0.618,3,26511.42,Other,0
+101974.64,Employed,402.8,0.308,0,8293.33,Home Improvement,0
+44082.68,Self-employed,465.06,0.415,0,5063.51,Other,0
+123319.01,Employed,538.52,0.0755,0,33696.42,Major Purchase,1
+75178.19,Employed,458.91,0.428,0,31153.69,Debt Consolidation,1
+50556.45,Self-employed,500.14,0.217,0,5373.81,Medical Expenses,0
+117685.89,Employed,500.74,0.151,0,46464.57,Home Improvement,1
+72384.75,Employed,486.72,0.168,0,7768.01,Debt Consolidation,0
+109812.79,Employed,540.25,0.267,0,14314.2,Home Improvement,1
+42600.48,Employed,456.63,0.504,0,22183.99,Major Purchase,0
+54937.19,Employed,523.76,0.326,0,8518.49,Debt Consolidation,1
+44143.17,Employed,417.25,0.407,2,5996.41,Debt Consolidation,0
+64846.99,Employed,462.4,0.551,1,32653.37,Major Purchase,0
+71442.48,Employed,456.07,0.491,1,8213.94,Home Improvement,0
+22686.38,Employed,459.22,0.308,0,1817.14,Medical Expenses,1
+78200.71,Employed,470.45,0.105,1,12633.93,Home Improvement,0
+84001.85,Unemployed,533.24,0.0168,0,2850.27,Major Purchase,1
+69395.44,Self-employed,524.85,0.128,0,7385.17,Debt Consolidation,0
+31299.38,Self-employed,416.29,0.31,1,4966.7,Medical Expenses,0
+166367.94,Employed,499.45,0.0926,1,50640.5,Debt Consolidation,1
+88944.42,Employed,463.1,0.384,0,11127.19,Medical Expenses,0
+159710.99,Employed,494.49,0.0775,0,58804.72,Home Improvement,0
+99430.79,Employed,491.94,0.234,2,15222.06,Home Improvement,0
+38195.01,Employed,464.71,0.433,1,1858.46,Medical Expenses,1
+80344.02,Employed,512.73,0.494,1,32146.06,Debt Consolidation,0
+46001.5,Employed,486.78,0.0848,0,13785.59,Home Improvement,0
+124456.33,Employed,461.26,0.223,2,4538.49,Home Improvement,0
+128859.03,Employed,524.7,0.117,1,43558.23,Debt Consolidation,0
+149604.36,Employed,473.33,0.181,1,11115.76,Other,0
+104147.28,Employed,463.6,0.059,0,7813.12,Home Improvement,0
+58850.87,Employed,466.82,0.088,0,5080.16,Debt Consolidation,0
+52497.57,Employed,372.62,0.666,0,21334.42,Debt Consolidation,0
+81134.84,Employed,483.72,0.26,0,9102.39,Debt Consolidation,0
+101042.63,Employed,494.97,0.0839,0,5443.47,Home Improvement,1
+47868.24,Employed,520.39,0.252,1,14393.2,Other,0
+37515.58,Employed,441.61,0.364,0,10962.77,Business,0
+25912.1,Other,448.53,0.484,0,22653.53,Medical Expenses,0
+54864.92,Employed,418.34,0.258,0,5509.42,Major Purchase,0
+203586.7,Employed,514.07,0.0812,0,12531.96,Medical Expenses,1
+64781.25,Unemployed,465.77,0.262,1,8894.39,Debt Consolidation,0
+58013.94,Self-employed,495.77,0.639,0,16185.4,Business,0
+82511.71,Employed,485.15,0.159,1,7570.14,Debt Consolidation,0
+87098.91,Employed,465.77,0.196,0,11813.0,Debt Consolidation,1
+97201.11,Employed,491.2,0.235,0,6625.03,Medical Expenses,0
+51699.71,Self-employed,485.43,0.228,0,8314.5,Debt Consolidation,0
+50923.77,Self-employed,429.94,0.352,0,7973.23,Business,0
+21013.92,Self-employed,480.14,0.0856,0,6010.75,Debt Consolidation,0
+61238.5,Employed,491.81,0.39,0,31024.94,Home Improvement,0
+63094.52,Self-employed,492.39,0.435,1,19121.82,Debt Consolidation,0
+111614.35,Employed,535.08,0.0583,0,24717.22,Major Purchase,1
+23757.17,Other,436.17,0.159,0,4462.28,Business,0
+55697.46,Employed,395.3,0.745,0,31154.79,Medical Expenses,0
+22129.27,Employed,422.04,0.585,0,5337.41,Major Purchase,0
+73548.83,Employed,494.3,0.218,0,25003.41,Debt Consolidation,0
+61698.55,Self-employed,475.09,0.292,1,2962.17,Major Purchase,0
+131678.46,Employed,493.58,0.0512,1,6399.57,Medical Expenses,1
+110145.12,Employed,493.54,0.215,1,11684.57,Business,0
+153252.51,Employed,492.46,0.126,0,63063.28,Debt Consolidation,0
+144366.53,Employed,528.92,0.0818,0,54599.96,Debt Consolidation,0
+216073.84,Employed,524.52,0.121,2,19693.25,Debt Consolidation,0
+132220.32,Employed,512.44,0.0381,0,30184.44,Home Improvement,0
+52562.48,Other,440.28,0.363,0,8775.38,Debt Consolidation,0
+102136.91,Employed,510.94,0.359,0,43211.67,Business,0
+35407.67,Employed,470.08,0.376,0,5937.61,Other,0
+44097.63,Employed,487.62,0.0782,0,6457.17,Major Purchase,0
+91770.25,Unemployed,430.72,0.196,1,15012.14,Business,0
+91224.24,Self-employed,508.83,0.249,0,17093.31,Debt Consolidation,0
+215079.68,Employed,516.17,0.258,2,66089.45,Debt Consolidation,1
+109018.23,Employed,488.24,0.144,0,19877.09,Debt Consolidation,0
+139679.55,Employed,536.13,0.425,0,53081.23,Debt Consolidation,1
+68208.95,Employed,449.35,0.272,0,13321.74,Debt Consolidation,0
+45225.14,Employed,471.19,0.344,0,9691.17,Debt Consolidation,1
+103305.81,Employed,481.08,0.152,0,23688.67,Major Purchase,0
+62761.6,Employed,439.6,0.226,1,3671.2,Debt Consolidation,1
+93960.09,Employed,519.61,0.309,1,27376.06,Debt Consolidation,0
+98836.83,Employed,473.34,0.26,1,18728.98,Major Purchase,0
+140845.75,Unemployed,486.6,0.233,1,35568.56,Major Purchase,0
+35664.51,Employed,403.4,0.497,1,4615.55,Business,0
+199848.16,Employed,491.97,0.334,0,191143.04,Debt Consolidation,0
+45252.58,Employed,519.34,0.146,0,12838.58,Home Improvement,1
+124968.41,Employed,494.39,0.403,0,28633.35,Home Improvement,0
+69876.68,Self-employed,493.73,0.136,0,7316.18,Home Improvement,0
+78546.31,Employed,510.24,0.191,0,26948.35,Debt Consolidation,0
+147240.23,Employed,512.96,0.131,1,20422.48,Business,0
+46436.58,Unemployed,455.87,0.312,0,10461.66,Medical Expenses,0
+73658.2,Employed,495.87,0.346,0,34441.0,Debt Consolidation,0
+38022.53,Unemployed,424.53,0.326,0,9292.03,Medical Expenses,0
+37073.33,Employed,464.06,0.172,0,2317.56,Business,1
+51676.23,Employed,466.87,0.288,0,10698.14,Debt Consolidation,0
+74571.58,Employed,485.51,0.394,0,42203.75,Debt Consolidation,0
+56425.48,Employed,489.94,0.223,1,20852.07,Debt Consolidation,0
+38481.67,Employed,376.97,0.165,0,3948.0,Major Purchase,0
+37544.34,Employed,504.58,0.312,1,5315.41,Debt Consolidation,0
+19725.96,Self-employed,393.57,0.293,0,3182.89,Medical Expenses,0
+87684.12,Employed,402.57,0.292,1,6718.1,Home Improvement,0
+35070.85,Employed,506.53,0.0807,0,5207.38,Debt Consolidation,0
+81063.84,Employed,451.32,0.417,0,39080.78,Home Improvement,0
+22387.56,Self-employed,393.77,0.699,0,6315.46,Debt Consolidation,0
+51898.97,Unemployed,408.06,0.423,1,2924.99,Major Purchase,0
+38383.14,Employed,393.02,0.427,0,6694.3,Home Improvement,0
+95247.78,Employed,519.27,0.414,0,18187.78,Business,1
+33141.91,Self-employed,485.71,0.428,0,16323.31,Business,0
+39200.32,Self-employed,423.36,0.342,1,7354.87,Major Purchase,0
+41682.99,Employed,461.64,0.253,0,6593.48,Major Purchase,0
+114948.61,Employed,475.28,0.22,0,34727.3,Debt Consolidation,0
+174370.35,Employed,515.34,0.261,2,65074.02,Debt Consolidation,0
+34120.9,Unemployed,452.53,0.183,0,4822.59,Other,0
+69571.11,Self-employed,503.28,0.282,1,9404.54,Home Improvement,0
+53915.97,Self-employed,462.05,0.335,0,15775.38,Other,0
+40008.2,Employed,521.21,0.113,0,17921.15,Major Purchase,1
+20688.48,Unemployed,401.87,0.625,0,8590.59,Debt Consolidation,0
+149506.73,Employed,522.29,0.212,0,60784.93,Medical Expenses,0
+57085.77,Employed,470.28,0.252,1,3741.06,Other,0
+91668.13,Employed,473.24,0.589,1,12814.96,Debt Consolidation,0
+148726.73,Unemployed,509.15,0.147,0,10558.16,Debt Consolidation,1
+219033.85,Employed,531.63,0.25,0,59194.47,Debt Consolidation,0
+66771.5,Employed,484.95,0.177,0,15554.64,Major Purchase,0
+58499.33,Employed,485.44,0.203,0,21272.06,Business,0
+117904.89,Employed,517.28,0.165,0,21117.78,Debt Consolidation,0
+72990.46,Employed,475.28,0.201,0,5564.21,Business,1
+262427.36,Employed,537.91,0.227,0,63623.08,Debt Consolidation,1
+31733.14,Employed,424.04,0.5,0,11377.04,Other,0
+100299.32,Employed,467.28,0.466,0,30919.8,Debt Consolidation,0
+41268.0,Employed,430.78,0.328,0,5479.73,Debt Consolidation,0
+28691.13,Employed,383.26,0.238,1,6109.41,Medical Expenses,0
+34359.87,Employed,516.04,0.651,0,22913.42,Debt Consolidation,0
+146252.13,Employed,544.53,0.214,0,38431.52,Debt Consolidation,1
+46962.45,Employed,504.34,0.206,0,8110.35,Home Improvement,0
+117213.55,Employed,497.19,0.447,1,74260.96,Other,0
+43204.67,Employed,399.83,0.283,0,5476.62,Home Improvement,0
+133855.79,Employed,496.12,0.238,0,14231.75,Debt Consolidation,0
+125156.68,Other,513.65,0.17,0,31844.43,Debt Consolidation,1
+61988.76,Employed,464.54,0.41,2,11022.02,Debt Consolidation,0
+153326.98,Employed,479.61,0.55,1,66752.21,Home Improvement,0
+81274.88,Employed,518.53,0.283,0,47353.63,Home Improvement,0
+61194.46,Employed,477.29,0.52,2,27336.58,Other,0
+36153.33,Self-employed,406.11,0.661,0,42810.46,Business,0
+29685.45,Self-employed,420.27,0.192,0,11020.67,Medical Expenses,0
+83410.24,Unemployed,495.55,0.0849,0,10684.15,Major Purchase,0
+63168.49,Unemployed,492.46,0.169,0,15590.01,Home Improvement,0
+59579.05,Self-employed,477.89,0.336,1,5613.12,Debt Consolidation,0
+121908.57,Employed,489.93,0.259,0,27507.49,Debt Consolidation,0
+28706.04,Employed,447.71,0.396,0,3472.27,Debt Consolidation,0
+77288.77,Employed,460.35,0.205,1,16817.83,Home Improvement,0
+160014.0,Employed,505.47,0.0393,0,11687.31,Debt Consolidation,0
+66123.0,Unemployed,483.86,0.255,1,24202.47,Business,0
+67190.25,Employed,535.85,0.308,1,12163.86,Debt Consolidation,0
+217000.27,Employed,457.59,0.267,0,27863.49,Debt Consolidation,1
+56669.05,Employed,472.21,0.409,1,6266.83,Home Improvement,0
+36372.31,Employed,476.78,0.606,0,58372.23,Home Improvement,0
+98202.18,Employed,402.92,0.411,2,10734.79,Debt Consolidation,0
+97007.43,Employed,474.54,0.384,0,27999.11,Home Improvement,0
+86951.46,Employed,513.41,0.14,0,10173.67,Debt Consolidation,1
+125914.6,Employed,404.62,0.275,1,16927.45,Debt Consolidation,0
+29226.42,Self-employed,509.45,0.208,0,3949.06,Major Purchase,1
+90633.47,Employed,530.73,0.0435,0,17997.72,Business,0
+124967.84,Employed,433.17,0.386,0,10134.2,Debt Consolidation,0
+64220.65,Self-employed,409.01,0.126,1,3471.92,Major Purchase,0
+49533.12,Employed,501.36,0.0625,0,6192.33,Debt Consolidation,0
+63106.3,Unemployed,499.01,0.106,0,3954.87,Debt Consolidation,0
+62386.26,Self-employed,490.03,0.504,1,43038.45,Debt Consolidation,0
+37790.27,Employed,430.53,0.304,0,18073.78,Home Improvement,0
+39133.86,Employed,502.6,0.57,0,42712.78,Debt Consolidation,1
+146243.86,Employed,540.38,0.0585,0,78440.45,Debt Consolidation,0
+57812.1,Employed,449.94,0.324,0,6520.43,Other,0
+244281.13,Employed,527.0,0.179,1,39169.97,Business,0
+237126.01,Employed,542.23,0.225,0,93806.89,Debt Consolidation,0
+46234.22,Self-employed,475.53,0.258,0,16369.98,Debt Consolidation,0
+93985.2,Employed,426.15,0.157,1,18893.65,Business,0
+109422.03,Unemployed,502.63,0.209,0,58313.24,Major Purchase,0
+27255.09,Unemployed,473.8,0.267,0,9714.13,Other,0
+157895.81,Employed,535.74,0.0627,0,57502.75,Home Improvement,1
+121426.8,Employed,511.49,0.175,1,56290.67,Debt Consolidation,0
+105399.98,Employed,433.58,0.375,0,37801.26,Debt Consolidation,0
+110536.29,Self-employed,467.4,0.324,0,30981.26,Other,0
+130918.53,Employed,441.51,0.347,0,5975.35,Business,0
+57580.05,Unemployed,494.74,0.17,0,13492.86,Medical Expenses,0
+132009.97,Employed,478.08,0.27,0,30154.39,Major Purchase,0
+130081.31,Self-employed,491.76,0.319,1,17284.3,Business,0
+79182.69,Employed,519.47,0.0922,0,9804.11,Debt Consolidation,1
+61073.74,Self-employed,358.94,0.513,1,14553.49,Debt Consolidation,0
+34675.01,Self-employed,474.95,0.408,0,8813.61,Home Improvement,0
+43246.68,Self-employed,493.14,0.0922,0,20610.07,Business,0
+198006.59,Employed,537.34,0.0483,0,47815.43,Debt Consolidation,0
+32658.54,Unemployed,461.92,0.24,0,4981.59,Major Purchase,0
+130617.46,Employed,473.2,0.0693,0,17407.63,Home Improvement,0
+65202.65,Unemployed,475.26,0.384,0,25164.37,Debt Consolidation,0
+57182.1,Employed,459.76,0.558,0,28879.91,Home Improvement,0
+82405.98,Unemployed,515.05,0.275,1,19094.76,Debt Consolidation,0
+82884.86,Employed,415.3,0.379,1,8266.15,Major Purchase,0
+46915.38,Self-employed,414.18,0.138,0,5296.4,Other,0
+22680.48,Self-employed,434.68,0.16,0,2198.58,Business,0
+80639.88,Self-employed,467.92,0.298,0,12607.38,Debt Consolidation,0
+238670.95,Self-employed,504.68,0.134,1,26681.95,Debt Consolidation,0
+65261.92,Unemployed,487.27,0.232,0,11085.79,Business,0
+94291.42,Employed,512.02,0.197,0,21322.4,Debt Consolidation,0
+27103.28,Employed,469.41,0.354,0,6010.19,Business,0
+53852.47,Employed,459.32,0.317,0,8247.51,Home Improvement,0
+90142.74,Employed,398.75,0.675,2,19673.72,Home Improvement,0
+73313.36,Employed,499.53,0.0749,0,5289.43,Home Improvement,0
+133945.59,Employed,517.39,0.269,0,7710.77,Debt Consolidation,1
+58260.95,Unemployed,498.24,0.504,0,15343.75,Debt Consolidation,0
+59879.5,Employed,488.47,0.39,1,8112.4,Major Purchase,0
+113607.68,Self-employed,477.36,0.217,1,21922.54,Debt Consolidation,0
+29199.13,Unemployed,454.21,0.237,0,6533.97,Medical Expenses,0
+42773.87,Employed,521.16,0.144,0,6918.97,Medical Expenses,1
+53383.42,Self-employed,481.94,0.329,0,18094.95,Debt Consolidation,0
+38235.42,Employed,462.33,0.333,0,11175.28,Other,0
+52592.13,Other,492.6,0.147,0,12667.45,Major Purchase,0
+38509.41,Employed,477.46,0.592,2,4752.04,Home Improvement,0
+75845.86,Employed,455.48,0.0931,0,10772.58,Home Improvement,0
+111909.65,Employed,527.66,0.174,0,10510.15,Debt Consolidation,1
+64159.36,Unemployed,424.8,0.319,0,11101.05,Other,0
+59703.81,Employed,527.44,0.0521,0,14953.04,Major Purchase,0
+49616.75,Other,422.4,0.768,0,24731.48,Medical Expenses,0
+46463.0,Self-employed,476.59,0.513,0,19837.36,Home Improvement,0
+99645.65,Employed,499.23,0.256,0,114653.64,Major Purchase,0
+121879.96,Employed,537.72,0.113,0,19447.78,Debt Consolidation,1
+117368.96,Employed,497.89,0.0684,0,10906.29,Debt Consolidation,0
+82641.96,Employed,507.81,0.22,0,3922.88,Medical Expenses,1
+22077.21,Unemployed,466.55,0.415,1,15280.37,Other,0
+119607.94,Self-employed,458.02,0.596,1,52234.71,Home Improvement,0
+39208.42,Employed,443.75,0.389,0,15516.12,Debt Consolidation,0
+85900.38,Employed,502.54,0.207,0,5597.6,Debt Consolidation,0
+105439.32,Employed,523.73,0.125,1,15400.83,Debt Consolidation,1
+61664.31,Employed,469.41,0.11,0,6298.28,Debt Consolidation,0
+46802.47,Employed,519.66,0.145,0,8166.32,Debt Consolidation,0
+52771.66,Employed,506.15,0.386,0,16053.91,Debt Consolidation,0
+131324.13,Self-employed,511.92,0.0696,0,17147.01,Debt Consolidation,0
+74339.22,Employed,488.23,0.276,0,9405.88,Other,0
+118877.28,Self-employed,525.92,0.2,1,18505.49,Business,1
+50133.25,Employed,522.7,0.386,0,19099.29,Major Purchase,1
+175017.15,Employed,511.24,0.0184,0,4147.35,Other,1
+222422.65,Employed,494.84,0.14,0,15299.66,Debt Consolidation,0
+52511.28,Employed,537.75,0.114,0,4829.89,Medical Expenses,1
+72218.07,Employed,490.38,0.387,1,9524.67,Major Purchase,1
+96976.82,Employed,406.05,0.105,2,7218.86,Home Improvement,0
+119521.59,Employed,456.92,0.571,0,66259.19,Business,0
+36555.54,Self-employed,521.03,0.397,0,17795.97,Debt Consolidation,0
+82787.01,Employed,452.13,0.628,0,31595.73,Home Improvement,0
+80732.15,Employed,457.53,0.27,2,15046.02,Home Improvement,0
+67210.09,Employed,429.16,0.544,1,23434.43,Major Purchase,0
+53619.63,Employed,365.51,0.554,0,3461.92,Major Purchase,0
+114293.98,Other,425.84,0.412,0,32366.04,Debt Consolidation,0
+48725.24,Employed,459.31,0.297,0,3901.26,Major Purchase,0
+58600.3,Employed,500.53,0.345,1,16526.02,Debt Consolidation,0
+79587.63,Employed,446.12,0.487,1,11789.94,Home Improvement,0
+140981.59,Employed,456.97,0.429,0,41623.24,Debt Consolidation,0
+68772.95,Employed,498.61,0.42,0,43521.72,Debt Consolidation,0
+72459.56,Employed,464.18,0.0871,1,6642.0,Home Improvement,0
+58235.26,Employed,502.83,0.402,0,18115.93,Business,0
+50718.13,Self-employed,495.89,0.163,0,5248.32,Home Improvement,1
+45171.5,Other,464.36,0.0917,0,3891.8,Debt Consolidation,0
+113565.66,Employed,475.24,0.236,0,16234.85,Debt Consolidation,1
+159669.37,Employed,460.02,0.153,0,17005.23,Home Improvement,1
+73712.02,Employed,420.07,0.284,2,30818.81,Home Improvement,0
+117085.61,Self-employed,504.44,0.165,0,62358.53,Major Purchase,0
+112936.83,Employed,494.27,0.285,1,7636.22,Debt Consolidation,0
+42005.17,Employed,356.25,0.594,1,3621.05,Other,0
+115269.12,Employed,507.12,0.201,2,24336.23,Major Purchase,1
+71944.7,Employed,495.87,0.112,1,9752.59,Debt Consolidation,0
+78455.93,Employed,483.11,0.141,0,5288.86,Major Purchase,1
+59040.03,Self-employed,531.41,0.269,0,24147.54,Debt Consolidation,0
+67968.15,Employed,418.76,0.528,0,32520.75,Debt Consolidation,0
+106625.99,Employed,501.36,0.132,0,11516.05,Home Improvement,0
+186675.03,Employed,539.1,0.0481,1,27671.17,Home Improvement,0
+100426.47,Employed,442.69,0.123,0,5380.09,Other,0
+98583.46,Employed,507.06,0.511,3,24062.27,Debt Consolidation,0
+113419.53,Employed,447.07,0.0896,0,21339.55,Other,0
+105786.34,Employed,508.61,0.238,0,20681.4,Other,0
+100463.8,Employed,450.3,0.25,1,24942.5,Home Improvement,0
+29613.19,Employed,425.66,0.539,0,16496.86,Debt Consolidation,0
+49288.57,Employed,448.16,0.483,0,5339.13,Major Purchase,0
+125417.64,Employed,490.95,0.575,1,33716.27,Debt Consolidation,0
+19110.94,Unemployed,408.03,0.776,1,2676.66,Business,0
+23539.87,Unemployed,485.83,0.155,0,3495.91,Debt Consolidation,1
+53085.82,Employed,541.19,0.172,0,23002.37,Home Improvement,0
+89547.63,Employed,508.74,0.127,0,4986.88,Home Improvement,1
+70185.58,Employed,531.23,0.151,1,9309.37,Debt Consolidation,1
+132271.36,Employed,487.86,0.0724,1,5500.47,Debt Consolidation,0
+82772.92,Employed,458.82,0.393,0,58889.45,Other,0
+27057.12,Unemployed,434.86,0.366,0,3561.72,Major Purchase,0
+57363.6,Employed,449.4,0.534,0,38107.19,Debt Consolidation,0
+69022.27,Employed,497.1,0.402,0,9977.08,Home Improvement,1
+50737.81,Employed,504.86,0.542,2,8971.33,Home Improvement,0
+91873.56,Employed,518.29,0.236,0,38894.82,Debt Consolidation,0
+93478.35,Unemployed,466.82,0.621,1,47229.38,Debt Consolidation,0
+64439.75,Self-employed,444.95,0.605,3,17875.94,Home Improvement,0
+131834.21,Employed,460.63,0.381,0,22515.36,Home Improvement,0
+65700.04,Employed,471.14,0.271,0,14543.82,Other,0
+177906.86,Employed,540.81,0.0105,0,8603.48,Debt Consolidation,0
+176058.6,Unemployed,522.5,0.03,0,70585.06,Debt Consolidation,0
+52891.43,Employed,456.8,0.154,0,11365.61,Debt Consolidation,1
+101622.18,Employed,518.76,0.349,0,27256.0,Debt Consolidation,1
+187297.08,Employed,519.27,0.145,0,38955.04,Major Purchase,1
+42561.47,Self-employed,480.03,0.482,1,23904.45,Home Improvement,0
+31660.0,Self-employed,486.9,0.383,0,8657.81,Debt Consolidation,0
+26768.65,Unemployed,436.05,0.283,0,6306.46,Home Improvement,0
+63246.17,Employed,413.88,0.151,0,7714.15,Debt Consolidation,0
+132510.99,Employed,543.24,0.179,0,42756.69,Debt Consolidation,1
+42490.39,Employed,462.57,0.207,0,23827.57,Debt Consolidation,0
+34052.44,Employed,464.6,0.22,0,3160.13,Debt Consolidation,0
+36246.89,Self-employed,482.26,0.452,0,13453.8,Medical Expenses,0
+32763.82,Employed,485.89,0.224,0,5662.3,Major Purchase,0
+65236.47,Employed,429.41,0.143,0,7112.34,Business,0
+156187.09,Employed,439.71,0.36,0,28914.07,Debt Consolidation,0
+70714.5,Employed,442.46,0.534,0,32063.81,Home Improvement,0
+35459.27,Unemployed,479.22,0.201,0,8780.84,Medical Expenses,0
+79889.68,Employed,471.43,0.644,1,42387.36,Debt Consolidation,0
+121005.81,Employed,506.78,0.108,0,12707.51,Debt Consolidation,0
+45902.78,Self-employed,404.82,0.633,0,36244.56,Major Purchase,0
+96251.89,Self-employed,453.07,0.337,0,28065.25,Major Purchase,0
+59207.66,Unemployed,420.89,0.377,0,19925.12,Other,0
+56905.49,Employed,485.88,0.278,0,17081.03,Debt Consolidation,0
+91053.92,Employed,474.6,0.491,0,19175.37,Home Improvement,0
+76993.78,Employed,536.68,0.118,0,6995.84,Major Purchase,1
+97623.9,Employed,425.86,0.601,0,32613.44,Debt Consolidation,0
+73231.92,Employed,441.83,0.365,0,9127.35,Major Purchase,0
+44440.13,Employed,433.11,0.498,0,12808.39,Home Improvement,0
+56860.68,Employed,469.04,0.229,0,3867.55,Other,0
+117599.37,Employed,449.01,0.328,1,15017.92,Debt Consolidation,0
+81912.25,Employed,495.52,0.173,0,15634.11,Home Improvement,0
+60927.83,Employed,504.69,0.16,0,13172.75,Major Purchase,0
+95302.82,Employed,468.53,0.353,0,26532.87,Debt Consolidation,0
+41875.81,Self-employed,473.38,0.392,0,11613.35,Debt Consolidation,0
+95417.45,Employed,515.87,0.269,1,34797.57,Debt Consolidation,0
+76021.26,Other,460.33,0.343,1,40839.14,Debt Consolidation,0
+57698.27,Self-employed,505.61,0.0553,0,4229.99,Home Improvement,0
+45199.44,Unemployed,460.44,0.612,0,7374.68,Home Improvement,0
+26736.13,Employed,393.27,0.369,0,1895.22,Medical Expenses,0
+44306.1,Unemployed,442.23,0.358,0,7100.28,Debt Consolidation,0
+61517.62,Employed,487.24,0.442,0,21826.65,Debt Consolidation,0
+123800.75,Employed,519.57,0.169,0,28210.71,Debt Consolidation,1
+46276.94,Self-employed,513.1,0.121,0,8599.88,Medical Expenses,1
+25235.52,Employed,476.28,0.225,0,4309.65,Business,0
+270983.76,Employed,453.83,0.155,1,36796.99,Medical Expenses,0
+37115.24,Employed,502.9,0.439,0,7812.78,Major Purchase,0
+55473.38,Employed,408.58,0.37,0,18572.58,Debt Consolidation,0
+200379.88,Self-employed,508.89,0.086,0,53743.82,Debt Consolidation,0
+55335.97,Employed,410.07,0.3,2,8317.83,Debt Consolidation,0
+37775.36,Employed,440.37,0.381,0,16156.24,Other,0
+81975.48,Employed,465.9,0.348,0,33010.8,Major Purchase,0
+65234.5,Self-employed,481.67,0.464,1,16514.05,Business,0
+127163.63,Employed,461.7,0.221,0,18456.26,Debt Consolidation,0
+37670.42,Employed,424.54,0.169,0,5475.3,Business,0
+147971.0,Employed,546.56,0.0598,0,7201.6,Home Improvement,1
+125438.66,Employed,501.73,0.137,0,9973.5,Home Improvement,0
+197320.84,Employed,546.06,0.0356,0,19788.87,Home Improvement,1
+176361.77,Self-employed,478.93,0.216,1,37610.99,Other,0
+60916.76,Employed,491.65,0.176,0,6253.84,Debt Consolidation,0
+89972.63,Employed,495.27,0.0872,0,15188.29,Home Improvement,1
+82590.46,Employed,480.82,0.423,0,10619.08,Business,1
+78986.22,Unemployed,491.04,0.252,1,3496.87,Major Purchase,1
+77019.79,Employed,539.19,0.0927,0,9916.61,Debt Consolidation,1
+43581.74,Employed,495.33,0.268,1,15677.35,Business,0
+38629.43,Employed,503.74,0.16,0,4692.05,Debt Consolidation,1
+61441.36,Employed,494.97,0.122,1,5549.95,Debt Consolidation,1
+104668.11,Employed,527.1,0.142,0,10802.26,Debt Consolidation,1
+31614.77,Employed,451.16,0.341,1,15628.82,Home Improvement,0
+96099.38,Employed,466.15,0.107,0,23918.8,Other,0
+125746.29,Self-employed,443.65,0.175,0,22104.65,Debt Consolidation,0
+170442.23,Employed,513.73,0.173,1,28991.33,Home Improvement,0
+51988.95,Self-employed,444.37,0.136,0,8975.51,Medical Expenses,0
+88214.28,Employed,520.84,0.191,1,10352.41,Debt Consolidation,0
+61840.95,Employed,509.79,0.0993,0,7853.99,Debt Consolidation,0
+41619.13,Self-employed,430.4,0.313,0,9355.18,Business,0
+100146.5,Employed,534.89,0.0523,0,13143.25,Other,0
+52897.57,Self-employed,465.6,0.278,1,9248.64,Debt Consolidation,0
+52136.7,Employed,516.49,0.457,0,13646.3,Business,1
+60105.35,Self-employed,448.62,0.294,2,4065.07,Other,1
+56822.76,Self-employed,432.89,0.425,2,13344.79,Debt Consolidation,0
+49181.03,Employed,508.35,0.32,0,18926.7,Major Purchase,0
+54084.67,Self-employed,494.34,0.329,0,19087.48,Debt Consolidation,0
+71485.22,Employed,461.76,0.598,0,116553.47,Home Improvement,0
+39265.79,Employed,474.35,0.265,0,4752.34,Debt Consolidation,0
+63296.75,Employed,486.5,0.286,0,8447.05,Other,0
+107430.75,Employed,485.86,0.11,0,10451.7,Debt Consolidation,1
+85260.83,Employed,451.82,0.0677,0,7638.79,Business,0
+27406.8,Employed,426.39,0.254,0,5040.88,Debt Consolidation,0
+50706.67,Employed,461.64,0.139,0,2211.72,Debt Consolidation,0
+66812.5,Employed,474.62,0.264,0,24445.9,Business,0
+51370.38,Self-employed,426.49,0.196,0,5167.83,Home Improvement,0
+48761.57,Employed,427.94,0.248,0,5584.91,Home Improvement,0
+77074.48,Employed,494.29,0.0971,0,25370.98,Home Improvement,0
+91953.99,Employed,482.24,0.297,1,9282.35,Debt Consolidation,0
+52557.86,Self-employed,488.08,0.0818,0,8761.25,Medical Expenses,0
+59419.6,Self-employed,473.75,0.243,0,12338.48,Major Purchase,0
+151416.66,Employed,449.37,0.402,1,18051.49,Debt Consolidation,1
+76416.17,Employed,457.61,0.0407,0,1234.09,Other,1
+62596.89,Employed,503.17,0.508,1,12914.97,Major Purchase,0
+93730.22,Employed,417.23,0.367,1,7552.27,Medical Expenses,0
+92249.52,Employed,488.31,0.514,1,41083.43,Debt Consolidation,0
+87922.62,Other,446.0,0.227,0,18198.85,Debt Consolidation,0
+106288.54,Employed,535.36,0.0159,0,10110.43,Debt Consolidation,1
+86315.68,Employed,465.34,0.375,1,13048.21,Debt Consolidation,0
+165862.6,Employed,518.47,0.266,0,36453.48,Home Improvement,1
+20619.68,Self-employed,476.37,0.105,0,1632.57,Other,0
+37214.57,Self-employed,443.68,0.464,0,41952.34,Debt Consolidation,0
+143486.61,Employed,475.17,0.322,1,44200.64,Debt Consolidation,0
+90269.4,Self-employed,486.34,0.152,0,9533.4,Major Purchase,0
+51195.23,Employed,489.36,0.346,0,11124.11,Major Purchase,0
+29964.39,Employed,445.77,0.626,0,5981.86,Debt Consolidation,0
+115451.16,Employed,508.12,0.25,0,25311.28,Debt Consolidation,1
+58155.25,Employed,476.21,0.16,0,5094.34,Debt Consolidation,0
+37306.71,Employed,516.87,0.169,0,7337.9,Home Improvement,0
+158172.88,Employed,495.6,0.115,1,5828.67,Major Purchase,1
+66324.2,Employed,518.79,0.326,0,28229.69,Debt Consolidation,0
+70542.64,Employed,458.4,0.106,0,6902.23,Debt Consolidation,0
+222914.42,Employed,534.15,0.136,1,15244.8,Major Purchase,1
+64622.42,Employed,530.31,0.137,0,18663.83,Debt Consolidation,0
+53135.21,Employed,451.38,0.318,0,13062.49,Debt Consolidation,0
+38896.05,Self-employed,495.53,0.396,0,20493.61,Debt Consolidation,0
+47820.85,Unemployed,514.3,0.491,1,11458.87,Debt Consolidation,0
+71245.9,Employed,480.17,0.264,1,6348.63,Home Improvement,0
+54411.39,Employed,483.51,0.277,0,15113.94,Home Improvement,0
+96293.57,Employed,496.0,0.307,2,18600.82,Other,0
+94116.52,Employed,478.22,0.145,0,7999.88,Debt Consolidation,1
+63197.93,Employed,425.61,0.158,0,6957.73,Home Improvement,0
+51271.18,Employed,442.81,0.334,1,5347.63,Debt Consolidation,0
+102785.49,Employed,530.02,0.115,0,54656.35,Home Improvement,0
+54282.76,Employed,450.9,0.137,1,15898.44,Home Improvement,0
+456784.58,Employed,544.25,0.0317,0,58333.81,Debt Consolidation,1
+126347.92,Employed,425.66,0.346,2,17065.64,Home Improvement,0
+103338.68,Employed,544.25,0.167,0,18754.41,Debt Consolidation,1
+68392.06,Employed,522.13,0.286,1,18490.45,Home Improvement,1
+82022.11,Employed,527.81,0.405,0,13021.09,Medical Expenses,0
+63695.84,Employed,456.74,0.43,0,23062.65,Debt Consolidation,0
+58110.57,Employed,467.94,0.143,0,11725.13,Major Purchase,0
+80934.99,Self-employed,536.38,0.182,0,26048.28,Home Improvement,0
+60449.25,Self-employed,521.82,0.033,1,3192.33,Debt Consolidation,0
+47225.86,Employed,445.65,0.388,1,16526.2,Debt Consolidation,0
+162352.33,Employed,539.18,0.179,1,24851.06,Major Purchase,1
+198762.4,Employed,504.63,0.241,0,39655.38,Debt Consolidation,1
+140519.66,Employed,521.34,0.0558,0,19937.54,Home Improvement,1
+135046.27,Employed,483.75,0.239,1,20397.53,Business,0
+78834.65,Employed,478.26,0.223,1,20263.98,Debt Consolidation,0
+35596.15,Employed,496.86,0.597,0,17342.09,Medical Expenses,0
+162007.65,Employed,480.22,0.603,0,49777.2,Major Purchase,0
+67062.2,Employed,491.32,0.236,0,10336.41,Home Improvement,0
+60206.31,Employed,506.17,0.358,1,11600.05,Home Improvement,1
+39786.82,Employed,419.7,0.41,1,2257.89,Major Purchase,0
+141627.42,Employed,522.51,0.201,1,28396.18,Major Purchase,1
+152254.71,Employed,483.48,0.232,2,35805.81,Debt Consolidation,0
+162778.83,Employed,505.42,0.369,1,30088.27,Debt Consolidation,1
+89414.91,Employed,406.07,0.643,0,111346.46,Debt Consolidation,0
+82900.18,Employed,437.21,0.422,1,40340.37,Major Purchase,0
+39717.54,Self-employed,429.97,0.444,0,5168.26,Medical Expenses,0
+100597.15,Employed,482.58,0.156,0,3890.61,Business,1
+121264.61,Employed,528.8,0.322,0,53648.33,Debt Consolidation,0
+64166.14,Employed,487.31,0.455,1,11400.28,Debt Consolidation,1
+55876.66,Employed,452.16,0.134,2,4076.03,Other,0
+104768.84,Employed,436.73,0.325,0,27328.72,Debt Consolidation,0
+110732.43,Employed,524.17,0.367,1,28606.0,Debt Consolidation,0
+83308.06,Employed,460.18,0.418,0,21845.33,Home Improvement,0
+164649.12,Employed,466.96,0.167,0,53171.74,Debt Consolidation,0
+63145.54,Self-employed,489.85,0.445,1,23393.52,Home Improvement,0
+65006.63,Unemployed,418.96,0.474,0,28150.12,Debt Consolidation,0
+147898.62,Employed,493.96,0.0864,1,50206.19,Debt Consolidation,0
+97360.06,Employed,459.56,0.0865,0,3956.49,Home Improvement,1
+44708.51,Self-employed,471.76,0.693,1,36978.1,Home Improvement,0
+187508.61,Employed,542.61,0.117,0,63093.78,Major Purchase,1
+64448.23,Employed,485.46,0.115,0,3499.74,Home Improvement,0
+35364.33,Employed,422.36,0.546,1,6198.8,Debt Consolidation,0
+125460.75,Self-employed,520.19,0.159,0,47223.76,Other,0
+207190.89,Employed,479.86,0.0528,0,9041.69,Major Purchase,0
+79261.59,Unemployed,530.34,0.148,0,5158.16,Major Purchase,1
+71193.36,Employed,529.99,0.157,0,12447.24,Home Improvement,0
+87956.53,Unemployed,473.02,0.304,0,18303.57,Debt Consolidation,0
+43635.69,Employed,441.73,0.597,1,8015.96,Debt Consolidation,0
+101707.7,Employed,505.56,0.251,1,9839.7,Debt Consolidation,1
+38204.22,Self-employed,456.58,0.441,0,8660.24,Debt Consolidation,0
+92016.52,Employed,492.93,0.255,1,37212.81,Home Improvement,0
+52338.35,Employed,429.64,0.443,0,15197.91,Debt Consolidation,0
+153603.45,Employed,538.47,0.184,0,51138.65,Home Improvement,0
+26637.75,Other,449.0,0.284,1,2817.74,Home Improvement,0
+110401.16,Employed,451.75,0.241,1,10495.69,Debt Consolidation,0
+63933.15,Employed,492.12,0.287,0,12492.91,Debt Consolidation,0
+48670.03,Employed,460.49,0.0951,0,9011.16,Debt Consolidation,0
+109110.57,Employed,517.02,0.136,1,19117.97,Debt Consolidation,0
+52744.77,Employed,507.06,0.381,0,6648.73,Debt Consolidation,0
+82355.06,Self-employed,438.85,0.107,2,11364.01,Debt Consolidation,0
+68890.38,Employed,509.16,0.373,2,6793.73,Medical Expenses,0
+18030.47,Unemployed,356.51,0.612,1,1767.97,Other,0
+52310.0,Employed,456.48,0.387,0,11600.13,Medical Expenses,0
+67354.06,Employed,471.72,0.307,0,12374.59,Home Improvement,0
+73004.86,Employed,485.86,0.187,1,5101.69,Home Improvement,0
+162559.91,Employed,503.6,0.11,1,32080.78,Major Purchase,0
+84294.19,Employed,460.6,0.206,0,12431.45,Major Purchase,0
+146700.32,Employed,545.81,0.0737,0,22976.64,Major Purchase,0
+98685.85,Employed,454.11,0.144,1,13493.34,Medical Expenses,0
+47816.87,Employed,537.09,0.156,0,5953.24,Medical Expenses,0
+129393.84,Employed,477.25,0.106,0,13286.6,Home Improvement,1
+156749.54,Employed,437.57,0.419,2,26440.92,Debt Consolidation,0
+88437.87,Employed,428.14,0.328,1,41861.33,Debt Consolidation,0
+55804.61,Employed,490.83,0.139,0,4981.48,Major Purchase,0
+68223.26,Self-employed,479.79,0.142,0,7770.96,Other,0
+31755.71,Employed,442.4,0.376,0,10886.74,Debt Consolidation,0
+117795.67,Employed,419.59,0.261,1,12649.97,Debt Consolidation,0
+178160.62,Employed,527.29,0.169,1,60775.94,Debt Consolidation,0
+284060.15,Employed,506.69,0.028,0,16510.47,Major Purchase,1
+39447.22,Employed,412.16,0.71,0,21277.23,Home Improvement,0
+180495.18,Employed,508.06,0.345,1,37322.77,Debt Consolidation,1
+66043.98,Employed,454.82,0.166,0,11408.03,Debt Consolidation,0
+79793.55,Employed,502.15,0.138,0,31360.47,Other,0
+52511.63,Other,489.23,0.275,0,24287.34,Home Improvement,0
+84837.91,Employed,526.78,0.245,0,21486.53,Debt Consolidation,0
+49326.63,Employed,505.9,0.227,0,12251.11,Medical Expenses,0
+31555.37,Employed,463.17,0.473,1,5102.26,Business,0
+108902.58,Employed,534.97,0.179,0,10075.39,Medical Expenses,1
+40247.82,Employed,447.78,0.138,0,9837.05,Medical Expenses,0
+84181.23,Employed,515.61,0.452,2,18612.25,Debt Consolidation,0
+71832.89,Employed,492.19,0.116,0,8609.25,Home Improvement,1
+90411.9,Unemployed,432.69,0.23,0,11342.13,Debt Consolidation,0
+106508.35,Employed,417.18,0.145,1,14262.48,Home Improvement,0
+107844.41,Employed,509.67,0.167,0,30233.2,Major Purchase,1
+41660.06,Employed,390.46,0.345,1,7451.07,Home Improvement,0
+110562.4,Employed,523.61,0.21,1,13776.92,Debt Consolidation,0
+32183.39,Employed,471.55,0.367,0,17961.92,Home Improvement,0
+28757.12,Employed,407.8,0.543,0,9512.52,Business,0
+50940.69,Employed,458.03,0.427,0,52065.66,Business,0
