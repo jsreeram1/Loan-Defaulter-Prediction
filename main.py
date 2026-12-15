@@ -1,9 +1,12 @@
 from pathlib import Path
-from src.preprocessing import load_raw_data, prepare_train_test_data
+from src.feature_engineering import (
+    load_raw_data,
+    run_feature_engineering_workflow,
+    save_artifacts,
+)
 
 
 def main():
-    # 1. Locate dataset (supports data/ or data/raw/)
     candidate_paths = [
         Path("data/loan_default_data.csv"),
         Path("data/loan_default_data.xlsx"),
@@ -16,33 +19,30 @@ def main():
     df = load_raw_data(data_path)
     print(f"Raw shape: {df.shape}")
 
-    # 2. Run stratified split, feature engineering, and preprocessing
-    X_train_df, X_test_df, y_train, y_test, pipeline, feature_names = prepare_train_test_data(
-        df=df,
-        test_size=0.2,
-        random_state=42,
-    )
+    # Run end-to-end feature engineering, selection, and validation
+    results = run_feature_engineering_workflow(df=df, test_size=0.2, random_state=42)
 
-    # 3. Validation checks
-    print("\n=== Sprint 3 Preprocessing Validation ===")
-    print(f"X_train processed shape: {X_train_df.shape}")
-    print(f"X_test processed shape:  {X_test_df.shape}")
-    print(f"Train default rate:      {y_train.mean()*100:.2f}%")
-    print(f"Test default rate:       {y_test.mean()*100:.2f}%")
-    print(f"Remaining nulls (Train): {X_train_df.isna().sum().sum()}")
-    print(f"Remaining nulls (Test):  {X_test_df.isna().sum().sum()}")
+    print("\n=== 1. Feature Importance Ranking (All Engineered + Encoded Features) ===")
+    print(results["rankings"].to_string(index=False))
 
-    print("\n=== Engineered & Encoded Feature Names ===")
-    for i, name in enumerate(feature_names, 1):
-        print(f"{i:2d}. {name}")
+    print("\n=== 2. Selected Features Retained by Pipeline ===")
+    selected = results["selected_features"]
+    print(f"Retained {len(selected)} / {len(results['rankings'])} features:")
+    for i, col in enumerate(selected, 1):
+        print(f" {i:2d}. {col}")
 
-    # 4. Save processed outputs for Sprint 4 modeling
-    output_dir = Path("data/processed")
-    output_dir.mkdir(parents=True, exist_ok=True)
+    print("\n=== 3. Baseline vs. Engineered Feature Validation (5-Fold Stratified CV) ===")
+    print(results["validation"].to_string(index=False))
 
-    X_train_df.assign(loan_default=y_train.values).to_csv(output_dir / "train_processed.csv", index=False)
-    X_test_df.assign(loan_default=y_test.values).to_csv(output_dir / "test_processed.csv", index=False)
-    print(f"\nSaved processed train and test datasets to '{output_dir}/'.")
+    print("\n=== 4. Processed Output Checks ===")
+    print(f"X_train selected shape:  {results['X_train'].shape}")
+    print(f"X_test selected shape:   {results['X_test'].shape}")
+    print(f"Remaining nulls (Train): {results['X_train'].isna().sum().sum()}")
+    print(f"Remaining nulls (Test):  {results['X_test'].isna().sum().sum()}")
+
+    # Save processed datasets and fitted pipeline artifacts
+    save_artifacts(results)
+    print("\nSaved processed datasets to 'data/processed/' and fitted pipeline to 'models/'.")
 
 
 if __name__ == "__main__":
