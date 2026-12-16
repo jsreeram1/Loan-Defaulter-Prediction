@@ -42,8 +42,6 @@ CATEGORICAL_COLS = [
 
 
 class BankingFeatureEngineer(BaseEstimator, TransformerMixin):
-    """Cleans synthetic artifacts and creates domain-specific credit risk features"""
-
     def __init__(self, include_engineered: bool = True):
         self.include_engineered = include_engineered
 
@@ -53,20 +51,17 @@ class BankingFeatureEngineer(BaseEstimator, TransformerMixin):
     def transform(self, X: pd.DataFrame) -> pd.DataFrame:
         df = X.copy()
 
-        # 1. Clean synthetic anomalies in number_of_existing_loans
         if "number_of_existing_loans" in df.columns:
             df["number_of_existing_loans"] = (
                 pd.to_numeric(df["number_of_existing_loans"], errors="coerce")
                 .clip(lower=0)
                 .round()
-         )
+            )
 
-        # 2. Enforce non-negative domain boundaries on numeric fields
         for col in ["annual_income", "loan_amount_requested", "debt_to_income_ratio", "credit_score"]:
             if col in df.columns:
                 df[col] = pd.to_numeric(df[col], errors="coerce").clip(lower=0)
 
-        # 3. Standardize categorical text
         for col in CATEGORICAL_COLS:
             if col in df.columns:
                 df[col] = (
@@ -76,7 +71,6 @@ class BankingFeatureEngineer(BaseEstimator, TransformerMixin):
                     .replace({"nan": np.nan, "None": np.nan, "": np.nan})
                 )
 
-        # 4. Create domain features if enabled
         if self.include_engineered:
             income = df["annual_income"]
             loan_amt = df["loan_amount_requested"]
@@ -97,7 +91,6 @@ class BankingFeatureEngineer(BaseEstimator, TransformerMixin):
 
 
 def load_raw_data(data_path: Path) -> pd.DataFrame:
-    """Loads CSV or Excel dataset and cleans header whitespace."""
     if not data_path.exists():
         raise FileNotFoundError(f"Dataset not found at: {data_path.resolve()}")
 
@@ -112,8 +105,6 @@ def build_feature_engineering_pipeline(
     selection_threshold: str = "0.75*mean",
     random_state: int = 42,
 ) -> Pipeline:
-    """Constructs an end-to-end Pipeline with cleaning, feature creation, scaling, encoding, and selection.""
-     
     numeric_cols = ALL_NUMERIC_COLS if include_engineered else RAW_NUMERIC_COLS
 
     numeric_transformer = Pipeline(
@@ -164,7 +155,6 @@ def build_feature_engineering_pipeline(
 
 
 def get_selected_feature_names(fitted_pipeline: Pipeline) -> List[str]:
-    """Extracts exact feature names surviving preprocessing and feature selection."""
     names = np.array(fitted_pipeline.named_steps["preprocessor"].get_feature_names_out())
 
     if "variance_filter" in fitted_pipeline.named_steps:
@@ -181,7 +171,6 @@ def compute_feature_rankings(
     y_train: pd.Series,
     random_state: int = 42,
 ) -> pd.DataFrame:
-    """Computes Mutual Information and Random Forest importance across all candidate features."""
     prep_only = build_feature_engineering_pipeline(
         include_engineered=True, use_feature_selection=False, random_state=random_state
     )
@@ -212,10 +201,6 @@ def validate_feature_engineering_impact(
     y_train: pd.Series,
     random_state: int = 42,
 ) -> pd.DataFrame:
-    """
-    Compares Baseline (raw features only) vs. Enhanced (engineered + selected features)
-    using Stratified 5-Fold Cross-Validation.
-    """
     cv = StratifiedKFold(n_splits=5, shuffle=True, random_state=random_state)
     scoring = {"roc_auc": "roc_auc", "pr_auc": "average_precision"}
 
@@ -259,22 +244,22 @@ def run_feature_engineering_workflow(
     test_size: float = 0.2,
     random_state: int = 42,
 ) -> Dict[str, object]:
-    """Executes stratified split, CV validation, feature selection, and train/test transformation.""" 
     df_clean = df.dropna(subset=[TARGET_COL]).copy()
     X = df_clean.drop(columns=[TARGET_COL])
     y = df_clean[TARGET_COL].astype(int)
+
     X_train, X_test, y_train, y_test = train_test_split(
-    X, y, test_size=test_size, stratify=y, random_state=random_state
+        X, y, test_size=test_size, stratify=y, random_state=random_state
     )
 
     validation_df = validate_feature_engineering_impact(X_train, y_train, random_state=random_state)
     rankings_df = compute_feature_rankings(X_train, y_train, random_state=random_state)
 
     final_pipeline = build_feature_engineering_pipeline(
-       include_engineered=True,
-       use_feature_selection=True,
-       selection_threshold="0.75*mean",
-       random_state=random_state,
+        include_engineered=True,
+        use_feature_selection=True,
+        selection_threshold="0.75*mean",
+        random_state=random_state,
     )
 
     X_train_sel = final_pipeline.fit_transform(X_train, y_train)
@@ -285,32 +270,31 @@ def run_feature_engineering_workflow(
     X_test_df = pd.DataFrame(X_test_sel, columns=selected_features, index=X_test.index)
 
     return {
-       "X_train": X_train_df,
-       "X_test": X_test_df,
-       "y_train": y_train,
-       "y_test": y_test,
-       "pipeline": final_pipeline,
-       "selected_features": selected_features,
-       "rankings": rankings_df,
-       "validation": validation_df,
+        "X_train": X_train_df,
+        "X_test": X_test_df,
+        "y_train": y_train,
+        "y_test": y_test,
+        "pipeline": final_pipeline,
+        "selected_features": selected_features,
+        "rankings": rankings_df,
+        "validation": validation_df,
     }
 
-    def save_artifacts(
+
+def save_artifacts(
     results: Dict[str, object],
     data_out_dir: Path = Path("data/processed"),
     model_out_dir: Path = Path("models"),
-    ) -> None:
-    """Saves selected datasets, fitted pipeline, and selected feature list for reuse."""
+) -> None:
     data_out_dir.mkdir(parents=True, exist_ok=True)
     model_out_dir.mkdir(parents=True, exist_ok=True)
 
     results["X_train"].assign(loan_default=results["y_train"].values).to_csv(
     data_out_dir / "train_selected.csv", index=False
-    )
+)
     results["X_test"].assign(loan_default=results["y_test"].values).to_csv(
     data_out_dir / "test_selected.csv", index=False
-    )
-
+)
     joblib.dump(results["pipeline"], model_out_dir / "feature_engineering_pipeline.joblib")
     with open(model_out_dir / "selected_features.json", "w", encoding="utf-8") as f:
-    json.dump(results["selected_features"], f, indent=2)
+        json.dump(results["selected_features"], f, indent=2)
