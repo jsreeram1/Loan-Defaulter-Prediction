@@ -1,106 +1,127 @@
-# Loan Defaulter Prediction
-
-# Comprehensive Literature Review:  
+# Loan Defaulter Prediction — Banking Credit Risk Classification
 
 ## 1. Project Overview
 Credit risk assessment and loan default prediction are critical binary classification problems in the banking and financial services sector. Accurately identifying borrowers likely to default (`loan_default = 1`) versus repay (`loan_default = 0`) enables financial institutions to minimize non-performing assets (NPAs), optimize credit pricing, and maintain regulatory compliance.
 
 ### Dataset Summary (Synthetic Banking Dataset)
-* **Total Records:** 1,000 rows
+* **Total Records:** 1,000 rows (0 duplicate records)
 * **Structure:** 7 predictor features + 1 binary target column (`loan_default`)
-* **Data Generation:** System-generated synthetic dataset
+* **Data Generation:** System-generated synthetic banking dataset
 
 | Column Name | Data Type | Sample Values | Domain & Observed Characteristics |
 | :--- | :--- | :--- | :--- |
-| `annual_income` | Numeric (`float`) | `104768.76`, `28046.52` | Borrower's yearly income; continuous scale requiring outlier inspection. |
-| `employment_status` | Categorical (`object`) | `Employed`, `Self-employed`, `Unemployed` | Nominal employment category; requires encoding (One-Hot / Target Encoding). |
-| `credit_score` | Numeric (`float`) | `474.48`, `538.07` | Continuous creditworthiness indicator (observed range ~356.25–549.01). |
-| `debt_to_income_ratio` | Numeric (`float`) | `0.451`, `0.0438`, `0.775` | Ratio of debt payments to income; key financial stress indicator. |
-| `number_of_existing_loans` | Numeric (`float`) | `-1.54`, `0.723`, `2.15` | Contains negative and fractional values (likely Gaussian noise from synthetic generation) requiring domain-rule cleaning/clipping. |
-| `loan_amount_requested` | Numeric (`float`) | `51369.18`, `4609.62` | Principal loan amount sought by the applicant. |
-| `loan_purpose` | Categorical (`object`) | `Home Improvement`, `Medical Expenses`, `Business`, `Major Purchase`, `Debt Consolidation` | Nominal category indicating intended use of funds. |
-| `loan_default` *(Target)* | Binary (`int`) | `0` (Non-Default), `1` (Default) | Imbalanced binary target (~20% default rate observed). |
+| `annual_income` | Numeric (`float`) | `104768.76`, `28046.52` | Borrower's yearly income; right-skewed with upper-tail outliers up to ~$500k. |
+| `employment_status` | Categorical (`object`) | `Employed`, `Self-employed`, `Unemployed`, `Other` | Nominal employment category; strong default-rate variation across groups. |
+| `credit_score` | Numeric (`float`) | `474.48`, `538.07` | Continuous creditworthiness indicator (observed range ~350–550). |
+| `debt_to_income_ratio` | Numeric (`float`) | `0.451`, `0.0438`, `0.775` | Ratio of existing debt payments to income (bounded between 0.0 and 0.8). |
+| `number_of_existing_loans` | Numeric (`float`) | `-1.54`, `0.723`, `2.15` | **Synthetic Artifact Note:** Contained negative and fractional Gaussian noise; clipped at `0` and rounded to integers. |
+| `loan_amount_requested` | Numeric (`float`) | `51369.18`, `4609.62` | Principal loan amount sought by the applicant; right-skewed distribution. |
+| `loan_purpose` | Categorical (`object`) | `Home Improvement`, `Medical Expenses`, `Business`, `Major Purchase`, `Debt Consolidation`, `Other` | Nominal category indicating intended use of funds. |
+| `loan_default` *(Target)* | Binary (`int`) | `0` (Non-Default), `1` (Default) | Moderately imbalanced binary target (~80% non-default, ~20% default). |
 
 ---
 
-## 2. Best Practices in Credit Risk Classification
+## 2. Sprint 1: Literature Review & Methodology Foundation
 
 ### A. Data Preprocessing & Synthetic Data Handling
 1. **Handling Synthetic Anomalies & Domain Constraints:**
    * Synthetic tabular datasets generated via statistical distributions often introduce impossible domain values (e.g., negative or continuous float values for `number_of_existing_loans`).
-   * **Best Practice:** Apply domain-constrained validation rules—either clipping negative values at `0` and rounding to integers, or treating raw continuous values carefully after verifying synthetic generation rules.
+   * **Best Practice:** Apply domain-constrained validation rules—clipping negative values at `0` and rounding to whole integers while enforcing non-negative boundaries on financial fields.
 2. **Class Imbalance Mitigation:**
-   * Loan default datasets are inherently imbalanced (defaults represent a minority class). Standard classifiers biased toward overall accuracy often fail to catch defaulters.
-   * **Best Practice:** Use **Stratified K-Fold Cross-Validation** to preserve class ratios across folds. Apply **SMOTE** (Synthetic Minority Over-sampling Technique), **ADASYN**, or algorithmic **class weighting** (`class_weight='balanced'`, `scale_pos_weight`) strictly *inside* training folds to prevent data leakage.
+   * Loan default datasets are moderately imbalanced (~80/20 split). Standard classifiers biased toward overall accuracy fail to catch minority-class defaulters.
+   * **Best Practice:** Use **Stratified K-Fold Cross-Validation** to preserve class ratios across folds and apply algorithmic **class weighting** (`class_weight='balanced'` or balanced sample weights) strictly *inside* training folds to prevent data leakage.
 3. **Feature Scaling & Encoding:**
-   * **Tree-based models** (Random Forest, XGBoost, LightGBM) are invariant to monotonic feature scaling and handle skewed financial distributions (`annual_income`, `loan_amount_requested`) natively.
-   * **Linear & Distance-based models** (Logistic Regression, SVM, Neural Networks) require `RobustScaler` or `StandardScaler` alongside **One-Hot Encoding** (for low-cardinality nominal features like `employment_status` and `loan_purpose`).
-
----
+   * **Tree-based models** (Random Forest, Gradient Boosting) handle skewed financial distributions natively.
+   * **Linear models** (Logistic Regression) require `RobustScaler` (scaling via median and IQR to resist income/loan outliers) alongside **One-Hot Encoding** for nominal categories.
 
 ### B. Feature Engineering Techniques for Credit Scoring
-Financial domain literature consistently demonstrates that interaction ratios outperform raw features in credit default modeling:
+Financial domain literature demonstrates that interaction ratios outperform raw features in credit default modeling:
 
 * **Loan-to-Income Ratio (LTI):**
-  
-         `LTI = loan_amount_requested / annual_income`
-    
-  Measures immediate repayment burden relative to gross earning capacity.
+
+$$
+\text{LTI} = \frac{\text{loan\_amount\_requested}}{\text{annual\_income}}
+$$
+
 * **Estimated Total Debt Burden:**
-  
-         `Total Debt Load = (annual_income * debt_to_income_ratio) + loan_amount_requested`
-  
-  Captures combined existing debt obligations plus the new requested facility.
-* **Credit Score Risk Tiers (Binning / Weight of Evidence):**
-  Grouping continuous `credit_score` values into risk bands or applying **Weight of Evidence (WoE)** transformations—an industry standard in banking scorecards—improves interpretability and monotonic risk capture.
+
+$$
+\text{Total Debt Load} = (\text{annual\_income} \times \text{debt\_to\_income\_ratio}) + \text{loan\_amount\_requested}
+$$
+
 * **Income per Existing Loan:**
-  
-        `Income per Loan = annual_income / (max(0, number_of_existing_loans) + 1)`
-  
-  Adjusts income capacity by existing credit line count.
+
+$$
+\text{Income per Loan} = \frac{\text{annual\_income}}{\max(0, \text{number\_of\_existing\_loans}) + 1}
+$$
+
+* **Credit Score & DTI Interaction:**
+
+$$
+\text{Credit Score Interaction} = \text{credit\_score} \times (1 - \text{debt\_to\_income\_ratio})
+$$
+
+### C. Evaluation Metrics for Imbalanced Classification
+Because a naive majority-class model achieves **80.0% accuracy** while catching **0% of defaults**, model evaluation prioritizes minority-class discrimination, recall, and probability calibration:
+
+1. **ROC-AUC:** Measures overall ranking separation across all classification thresholds.
+2. **PR-AUC (Precision-Recall AUC):** Evaluates minority-class precision-recall trade-offs reliably under class imbalance.
+3. **Recall (Sensitivity) & F2-Score:**
+
+$$
+\text{Recall} = \frac{TP}{TP + FN}
+$$
+
+   Prioritizes minimizing **False Negatives** (approving borrowers who default), which carry far greater financial cost in banking than False Positives.
+4. **Brier Score:** Evaluates probability calibration quality, essential when predicted probabilities are used for Expected Credit Loss ($\text{ECL} = \text{PD} \times \text{LGD} \times \text{EAD}$).
 
 ---
 
-### C. Candidate Model Architectures
-A structured benchmark progression from interpretable baselines to high-performing ensembles is recommended:
-
-| Model Family | Specific Algorithms | Strengths in Banking / Credit Risk | Limitations |
-| :--- | :--- | :--- | :--- |
-| **Linear Baseline** | Logistic Regression (L1/L2 Regularized) | Regulatory gold standard; produces calibrated probabilities and clear log-odds coefficients. | Assumes linear decision boundaries; requires scaling and outlier treatment. |
-| **Bagging Ensembles** | Random Forest, Extra Trees | Resistant to overfitting on small datasets (1,000 rows); captures non-linear interactions. | Less interpretable; can struggle with extreme class imbalance without tuning. |
-| **Gradient Boosting** | XGBoost, LightGBM, CatBoost | State-of-the-art performance on tabular financial data; supports built-in imbalance weighting (`scale_pos_weight`). | Prone to overfitting on small sample sizes (`n = 1,000`) if tree depth and learning rate are not regularized. |
-| **Explainability Layer** | SHAP (SHapley Additive exPlanations) | Bridges black-box ensemble accuracy with banking compliance by providing local and global feature attributions. | Computationally heavier for large datasets (fast on 1,000 rows). |
-
----
-
-### D. Evaluation Metrics for Imbalanced Classification
-Accuracy is misleading for loan default prediction (e.g., a naive model predicting `0` for all borrowers achieves ~80% accuracy while missing 100% of defaults). Evaluation must prioritize minority-class discrimination and cost-sensitive trade-offs:
-
-1. **ROC-AUC (Area Under the Receiver Operating Characteristic Curve):** Measures overall ranking ability across all classification thresholds.
-2. **PR-AUC (Precision-Recall AUC):** More informative than ROC-AUC when the positive class (`loan_default = 1`) is rare.
-3. **Recall (Sensitivity / True Positive Rate):**
-   $$\text{Recall} = \frac{TP}{TP + FN}$$
-   Critical in banking because **False Negatives** (approving a borrower who defaults) carry a much higher direct financial loss than **False Positives** (rejecting a creditworthy borrower).
-4. **F1-Score & F2-Score:** Harmonic mean of Precision and Recall; **F2-Score** weights Recall higher than Precision, aligning with asymmetric credit loss costs.
-5. **Brier Score / Log-Loss:** Evaluates probability calibration, which is essential if predicted probabilities are used to calculate Expected Credit Loss ($\text{ECL} = \text{PD} \times \text{LGD} \times \text{EAD}$).
-
----
-
-## 3. Roadmap & Methodology Selection
-
-* **Sprint 1 (Current):** Literature review, problem framing, schema audit, and metric selection (`README.md`).
-* **Sprint 2:** Exploratory Data Analysis (EDA), cleaning synthetic anomalies in `number_of_existing_loans`, statistical distribution checks, and correlation analysis.
-* **Sprint 3:** Preprocessing pipeline (`ColumnTransformer`), domain feature engineering (`LTI`, `Total Debt Load`), and Stratified K-Fold setup.
-* **Sprint 4 & 5:** Baseline modeling (Logistic Regression) vs. Ensemble benchmarking (Random Forest, XGBoost, LightGBM) with hyperparameter tuning and threshold optimization.
-* **Sprint 6:** Documentation - Model explainability (SHAP summary & force plots) and final deployment/reporting.
-
----
-
-## 4. Exploratory Data Analysis (EDA) Findings
+## 3. Sprint 2: Exploratory Data Analysis (EDA) Findings (`eda.ipynb`)
 
 ### Key Data Quality & Distribution Insights
-* **Dataset Completeness:** 1,000 rows and 8 columns with zero duplicate records.
-* **Synthetic Anomaly Rectified:** `number_of_existing_loans` contained negative and continuous float values (Gaussian noise centered near `0`); values were clipped at `0` and rounded to whole integers.
-* **Primary Numeric Predictors:** `credit_score` (`+0.35` correlation), `debt_to_income_ratio` (`-0.28`), and `annual_income` (`+0.24`) show the strongest separation between non-defaulters (`0`) and defaulters (`1`).
-* **Primary Categorical Predictor:** `employment_status` exhibits sharp default rate variation, with `Employed` applicants showing the highest default rate (~23%–24%) compared to `Self-employed` (~10%), `Unemployed` (~7.5%), and `Other` (~5%).
-* **Skewness & Multicollinearity:** `annual_income` and `loan_amount_requested` are heavily right-skewed with upper-tail outliers, warranting `RobustScaler` or log transformations in Sprint 3. No severe multicollinearity exists between predictors (all pairwise $|r| < 0.50$).
+* **Target Imbalance & Baseline Floor:** Exactly **800 rows (80.0%)** are non-defaulters (`0`) and **200 rows (20.0%)** are defaulters (`1`), establishing an **80.0% majority-class accuracy floor**.
+* **Synthetic Artifact Rectified:** `number_of_existing_loans` followed a symmetric Gaussian bell curve centered near `0` (ranging from `-3` to `+3`); clipping at `0` and rounding to integers restored business realism while preserving weak standalone correlation (`-0.09`).
+* **Primary Numeric Predictors:** `credit_score` (`+0.35` correlation), `debt_to_income_ratio` (`-0.28`), and `annual_income` (`+0.24`) showed the clearest separation between non-defaulters and defaulters in histograms and boxplots.
+* **Primary Categorical Predictor:** `employment_status` exhibited sharp default-rate variation (`Employed` at ~23%–24% vs. `Self-employed` at ~10%, `Unemployed` at ~7.5%, and `Other` at ~5%), whereas `loan_purpose` stayed within a narrower 16%–23% band.
+* **Skewness & Multicollinearity:** `annual_income` and `loan_amount_requested` exhibited strong right skewness and upper-tail outliers, motivating `RobustScaler`. Pairwise predictor correlations remained below `0.50`, confirming no severe multicollinearity.
+
+---
+
+## 4. Sprint 3: Preprocessing Pipeline & Feature Engineering (`src/preprocessing.py` & `src/feature_engineering.py`)
+
+### Architecture & Implementation
+* **Leakage-Free Pipeline:** Built a modular scikit-learn `Pipeline` and `ColumnTransformer` fitted strictly on the stratified 80% training split (`n = 800`) before transforming the 20% holdout test split (`n = 200`).
+* **Domain Feature Creation:** Engineered 6 credit-risk features (`loan_to_income_ratio`, `estimated_existing_debt`, `estimated_total_debt`, `total_debt_to_income_ratio`, `income_per_existing_loan`, and `credit_score_x_dti`).
+* **Feature Importance & Embedded Selection:** Applied `VarianceThreshold` and `SelectFromModel` (backed by a balanced `RandomForestClassifier`, threshold `0.75*mean`), retaining the **top 11 predictors**. Four engineered features ranked in the **Top 5 overall predictors**, with `loan_to_income_ratio` boosting Mutual Information to **`0.0567`** compared to **`0.0001`** for raw `annual_income`.
+
+---
+
+## 5. Sprint 4: Baseline Model Development & Model Experimentation (`src/models.py` & `src/advanced_models.py`)
+
+### Candidate Model Architectures
+Three distinct model families were evaluated using **Stratified 5-Fold Cross-Validation** on `X_train` (`n = 800`) and benchmarked on the holdout test set (`n = 200`):
+1. **Baseline Logistic Regression (`class_weight='balanced'`):** Linear log-odds scorecard serving as the interpretable banking benchmark.
+2. **Random Forest (`Advanced_RandomForest_Bagging`):** Parallel bagging ensemble of 300 decorrelated trees (`max_depth=8`, `min_samples_leaf=4`, `class_weight='balanced'`) designed to reduce variance.
+3. **Gradient Boosting (`Advanced_GradientBoosting`):** Sequential boosting ensemble of 200 shallow trees (`max_depth=3`, `learning_rate=0.05`, `subsample=0.8`) trained with balanced sample weights.
+
+### Holdout Test Set Performance Comparison
+
+| Model | Accuracy | Precision | Recall | F1-Score | F2-Score | ROC-AUC | PR-AUC | Brier Score | TP / FP / TN / FN |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **Baseline Logistic Regression** | 0.7500 | 0.4265 | **0.7250** | **0.5370** | **0.6360** | **0.8370** | **0.6313** | 0.1639 | 29 / 39 / 121 / 11 |
+| **Random Forest (Bagging)** | **0.7750** | **0.4528** | 0.6000 | 0.5161 | 0.5634 | 0.8205 | 0.5430 | **0.1406** | 24 / 29 / 131 / 16 |
+| **Gradient Boosting** | 0.7700 | 0.4464 | 0.6250 | 0.5208 | 0.5787 | 0.7986 | 0.4704 | 0.1550 | 25 / 31 / 129 / 15 |
+
+### Key Takeaways & Winner Selection
+* **Winner Selected (by CV ROC-AUC):** `Baseline_LogisticRegression` (`CV ROC-AUC = 0.8262`, `Test ROC-AUC = 0.8370`, `Test Recall = 0.7250`).
+* **Architectural Insight:** Because the synthetic dataset follows smooth, monotonic decision boundaries across `credit_score` and `loan_to_income_ratio` with a modest sample size (`n = 800` training rows), regularized Logistic Regression generalizes better than untuned tree ensembles—catching **29 of 40** test defaulters (`11 FN`) compared to **24–25** for the tree ensembles.
+* **Calibration Trade-off:** Random Forest achieved the lowest **Brier Score (`0.1406`)**, indicating stronger raw probability calibration, which motivates hyperparameter regularization and classification threshold optimization in **Sprint 5**.
+
+---
+
+## 6. Repository Structure & How to Reproduce
+
+```text
+loan-defaulter-prediction/
+├── README.md                          # Project documentation & sprint summaries
