@@ -1,38 +1,34 @@
 from pathlib import Path
-from src.feature_engineering import (
-    load_raw_data,
-    run_feature_engineering_workflow,
-    save_artifacts as save_fe_artifacts,
-)
+import random
+import numpy as np
 from src.model_optimization import (
-    load_processed_splits,
+    load_raw_train_test_splits,
     run_hyperparameter_optimization,
     save_optimization_artifacts,
 )
 
 
 def main():
-    processed_dir = Path("data/processed")
+    random.seed(42)
+    np.random.seed(42)
 
-    # 1. Ensure processed splits exist
-    if not (processed_dir / "train_selected.csv").exists():
-        candidate_paths = [
-            Path("data/loan_default_data.csv"),
-            Path("data/loan_default_data.xlsx"),
-            Path("data/raw/loan_default_data.csv"),
-            Path("data/raw/loan_default_data.xlsx"),
-        ]
-        data_path = next((p for p in candidate_paths if p.exists()), candidate_paths[0])
-        df = load_raw_data(data_path)
-        fe_results = run_feature_engineering_workflow(df=df, test_size=0.2, random_state=42)
-        save_fe_artifacts(fe_results, data_out_dir=processed_dir)
+    candidate_paths = [
+        Path("data/loan_default_data.csv"),
+        Path("data/loan_default_data.xlsx"),
+        Path("data/raw/loan_default_data.csv"),
+        Path("data/raw/loan_default_data.xlsx"),
+    ]
+    data_path = next((p for p in candidate_paths if p.exists()), candidate_paths[0])
 
-    # 2. Load processed train/test splits
-    X_train, X_test, y_train, y_test = load_processed_splits(processed_dir)
-    print(f"Loaded processed splits -> Train: {X_train.shape}, Test: {X_test.shape}")
+    # Load raw stratified splits so preprocessing & feature selection refit inside every CV fold
+    X_train, X_test, y_train, y_test = load_raw_train_test_splits(
+        data_path=data_path,
+        test_size=0.2,
+        random_state=42,
+    )
+    print(f"Loaded raw stratified splits -> Train: {X_train.shape}, Test: {X_test.shape}")
 
-    # 3. Run Sprint 5 Stratified 5-Fold Hyperparameter Tuning & Overfitting Diagnosis
-    print("\nRunning Stratified 5-Fold GridSearchCV across Logistic Regression, Random Forest, and Gradient Boosting...")
+    print("\nRunning leak-free Stratified 5-Fold GridSearchCV across all 3 model pipelines...")
     opt_results = run_hyperparameter_optimization(
         X_train=X_train,
         X_test=X_test,
@@ -60,9 +56,8 @@ def main():
         f"(Optimal Decision Threshold = {opt_results['best_threshold']})"
     )
 
-    # 4. Save final optimized model and reports
     save_optimization_artifacts(opt_results)
-    print("Saved final optimized model to 'models/' and tuning reports to 'reports/'.")
+    print("Saved final end-to-end pipelines to 'models/' and tuning reports to 'reports/'.")
 
 
 if __name__ == "__main__":
