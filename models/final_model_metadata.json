@@ -1,0 +1,23 @@
+{
+  "final_model_name": "Tuned_LogisticRegression",
+  "optimal_decision_threshold": 0.49,
+  "best_hyperparameters": {
+    "Tuned_LogisticRegression": {
+      "classifier__C": 0.5,
+      "classifier__penalty": "l1"
+    },
+    "Tuned_RandomForest": {
+      "classifier__max_depth": 10,
+      "classifier__max_features": 0.5,
+      "classifier__min_samples_leaf": 6,
+      "classifier__n_estimators": 200
+    },
+    "Tuned_GradientBoosting": {
+      "classifier__learning_rate": 0.02,
+      "classifier__max_depth": 2,
+      "classifier__min_samples_leaf": 8,
+      "classifier__n_estimators": 100,
+      "classifier__subsample": 0.8
+    }
+  }
+}
