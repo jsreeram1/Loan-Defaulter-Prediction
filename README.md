@@ -120,8 +120,27 @@ Three distinct model families were evaluated using **Stratified 5-Fold Cross-Val
 
 ---
 
-## 6. Repository Structure & How to Reproduce
+## 6. Sprint 5: Cross-Validation, Hyperparameter Tuning & Threshold Optimization (`src/model_optimization.py`)
 
-```text
-loan-defaulter-prediction/
-├── README.md                          # Project documentation & sprint summaries
+### Methodology & Overfitting Diagnosis
+To prevent data leakage and diagnose bias-variance trade-offs, full end-to-end scikit-learn `Pipeline` objects (`BankingFeatureEngineer` → `ColumnTransformer` → `VarianceThreshold` → `SelectFromModel` → `Classifier`) were tuned using **Stratified 5-Fold `GridSearchCV`** (`random_state=42`). Both training and validation ROC-AUC scores were tracked to measure the generalization gap (`Overfit_Gap = Train_ROC_AUC - Val_ROC_AUC`), and decision thresholds were tuned via **Out-of-Fold (OOF) F2-Score** maximization.
+
+| Tuned Model Pipeline | Train ROC-AUC | Val ROC-AUC (± Std) | Overfit Gap | Val PR-AUC | Optimal Threshold | Optimal Hyperparameters |
+| :--- | :---: | :---: | :---: | :---: | :---: | :--- |
+| **Tuned Logistic Regression** | 0.8409 | **0.8286 ± 0.0210** | **0.0123** | **0.5942** | **0.49** | `C=0.5`, `penalty='l1'` |
+| **Tuned Gradient Boosting** | 0.8834 | 0.8181 ± 0.0241 | 0.0653 | 0.5424 | 0.33 | `lr=0.02`, `max_depth=2`, `min_samples_leaf=8`, `n_estimators=100` |
+| **Tuned Random Forest** | 0.9744 | 0.8102 ± 0.0305 | 0.1642 | 0.5281 | 0.25 | `max_depth=10`, `min_samples_leaf=6`, `max_features=0.5`, `n_estimators=200` |
+
+### Holdout Test Performance at OOF-Optimized Thresholds (`n = 200`)
+
+| Tuned Model Pipeline | Threshold | Accuracy | Precision | Recall | F1-Score | F2-Score | ROC-AUC | PR-AUC | Brier Score | TP / FP / TN / FN |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **Tuned Logistic Regression** | **0.49** | **0.7500** | **0.4286** | 0.7500 | **0.5455** | 0.6522 | **0.8364** | **0.6136** | 0.1650 | 30 / 40 / 120 / 10 |
+| **Tuned Gradient Boosting** | 0.33 | 0.6350 | 0.3429 | **0.9000** | 0.4966 | 0.6792 | 0.8289 | **0.6136** | 0.1686 | 36 / 69 / 91 / 4 |
+| **Tuned Random Forest** | 0.25 | 0.6900 | 0.3804 | 0.8750 | 0.5303 | **0.6944** | 0.8233 | 0.5438 | **0.1427** | 35 / 57 / 103 / 5 |
+
+### Final Model Selection & Key Insights
+* **Final Selected Production Pipeline:** `Tuned_LogisticRegression` (`C=0.5`, L1 penalty, optimal threshold `0.49`), selected for achieving the highest **Validation ROC-AUC (`0.8286`)**, highest **Validation PR-AUC (`0.5942`)**, and minimal overfitting (**`Overfit_Gap = 0.0123`**).
+* **Impact of Regularization on Tree Ensembles:** Constraining tree depth (`max_depth=2`) and increasing minimum leaf size (`min_samples_leaf=8`) lifted `Tuned_GradientBoosting` holdout **ROC-AUC from `0.7986` to `0.8289`** and **PR-AUC from `0.4704` to `0.6136`**.
+* **Business Threshold Flexibility:** Depending on bank risk appetite, deploying `Tuned_LogisticRegression` at threshold **`0.49`** provides balanced screening (**75.0% Recall**, **75.0% Accuracy**), whereas deploying `Tuned_GradientBoosting` at threshold **`0.33`** maximizes default capture (**90.0% Recall**, catching **36 of 40** defaulters).
+
