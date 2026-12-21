@@ -1,0 +1,4 @@
+Model,Threshold,Accuracy,Precision,Recall,F1_Score,F2_Score,ROC_AUC,PR_AUC,Brier_Score,TP,FP,TN,FN
+Tuned_LogisticRegression,0.5,0.745,0.4179,0.7,0.5234,0.6167,0.8364,0.6136,0.165,28,39,121,12
+Tuned_GradientBoosting,0.5,0.75,0.4306,0.775,0.5536,0.6681,0.8289,0.6136,0.1686,31,41,119,9
+Tuned_RandomForest,0.5,0.775,0.4545,0.625,0.5263,0.5814,0.8233,0.5438,0.1427,25,30,130,15
