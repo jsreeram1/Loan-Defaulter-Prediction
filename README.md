@@ -3,6 +3,12 @@
 ## 1. Project Overview
 Credit risk assessment and loan default prediction are critical binary classification problems in the banking and financial services sector. Accurately identifying borrowers likely to default (`loan_default = 1`) versus repay (`loan_default = 0`) enables financial institutions to minimize non-performing assets (NPAs), optimize credit pricing, and maintain regulatory compliance.
 
+### Project Documentation Index (`documentation/`)
+* **[API & Module Reference](documentation/api_documentation.md)** — Python package interfaces (`src/`) and REST inference schema (`POST /api/v1/predict-default`).
+* **[Model Card & Explainability Report](documentation/model_explanation.md)** — Model architecture rationale, feature drivers, odds ratios, and threshold trade-offs.
+* **[Production Deployment & MLOps Guide](documentation/deployment_guide.md)** — Environment setup, batch/FastAPI scoring examples, and drift monitoring checklist.
+* **[Executive Capstone Report](documentation/project_report.md)** — End-to-end progression across Sprints 1–6 and banking underwriting recommendations.
+
 ### Dataset Summary (Synthetic Banking Dataset)
 * **Total Records:** 1,000 rows (0 duplicate records)
 * **Structure:** 7 predictor features + 1 binary target column (`loan_default`)
@@ -105,7 +111,7 @@ Three distinct model families were evaluated using **Stratified 5-Fold Cross-Val
 2. **Random Forest (`Advanced_RandomForest_Bagging`):** Parallel bagging ensemble of 300 decorrelated trees (`max_depth=8`, `min_samples_leaf=4`, `class_weight='balanced'`) designed to reduce variance.
 3. **Gradient Boosting (`Advanced_GradientBoosting`):** Sequential boosting ensemble of 200 shallow trees (`max_depth=3`, `learning_rate=0.05`, `subsample=0.8`) trained with balanced sample weights.
 
-### Holdout Test Set Performance Comparison
+### Holdout Test Set Performance Comparison (`n = 200`, Default Threshold `0.50`)
 
 | Model | Accuracy | Precision | Recall | F1-Score | F2-Score | ROC-AUC | PR-AUC | Brier Score | TP / FP / TN / FN |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -123,15 +129,16 @@ Three distinct model families were evaluated using **Stratified 5-Fold Cross-Val
 ## 6. Sprint 5: Cross-Validation, Hyperparameter Tuning & Threshold Optimization (`src/model_optimization.py`)
 
 ### Methodology & Overfitting Diagnosis
-To prevent data leakage and diagnose bias-variance trade-offs, full end-to-end scikit-learn `Pipeline` objects (`BankingFeatureEngineer` → `ColumnTransformer` → `VarianceThreshold` → `SelectFromModel` → `Classifier`) were tuned using **Stratified 5-Fold `GridSearchCV`** (`random_state=42`). Both training and validation ROC-AUC scores were tracked to measure the generalization gap (`Overfit_Gap = Train_ROC_AUC - Val_ROC_AUC`), and decision thresholds were tuned via **Out-of-Fold (OOF) F2-Score** maximization.
+Full end-to-end scikit-learn `Pipeline` objects (`BankingFeatureEngineer` → `ColumnTransformer` → `VarianceThreshold` → `SelectFromModel` → `Classifier`) were tuned using **Stratified 5-Fold `GridSearchCV`** (`random_state=42`). Generalization risk was explicitly diagnosed via `Overfit_Gap = Train_ROC_AUC - Val_ROC_AUC` (`< 0.03` Low Risk, `0.03–0.10` Moderate Risk, `> 0.10` High Risk), and classification cutoffs were optimized via **Out-of-Fold (OOF) F2-Score**.
 
-| Tuned Model Pipeline | Train ROC-AUC | Val ROC-AUC (± Std) | Overfit Gap | Val PR-AUC | Optimal Threshold | Optimal Hyperparameters |
-| :--- | :---: | :---: | :---: | :---: | :---: | :--- |
-| **Tuned Logistic Regression** | 0.8409 | **0.8286 ± 0.0210** | **0.0123** | **0.5942** | **0.49** | `C=0.5`, `penalty='l1'` |
-| **Tuned Gradient Boosting** | 0.8834 | 0.8181 ± 0.0241 | 0.0653 | 0.5424 | 0.33 | `lr=0.02`, `max_depth=2`, `min_samples_leaf=8`, `n_estimators=100` |
-| **Tuned Random Forest** | 0.9744 | 0.8102 ± 0.0305 | 0.1642 | 0.5281 | 0.25 | `max_depth=10`, `min_samples_leaf=6`, `max_features=0.5`, `n_estimators=200` |
+| Tuned Model Pipeline | Train ROC-AUC | Val ROC-AUC (± Std) | Overfit Gap | Risk Status | Val PR-AUC | Optimal Threshold | Optimal Hyperparameters |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
+| **Tuned Logistic Regression** | 0.8409 | **0.8286 ± 0.0210** | **0.0123** | Low Risk | **0.5942** | **0.49** | `C=0.5`, `penalty='l1'` |
+| **Tuned Gradient Boosting** | 0.8834 | 0.8181 ± 0.0241 | 0.0653 | Moderate Risk | 0.5424 | 0.33 | lr=0.02, max_depth=2, min_samples_leaf=8, n_estimators=100 |
+| **Tuned Random Forest** | 0.9744 | 0.8102 ± 0.0305 | 0.1642 | High Risk | 0.5281 | 0.25 | max_depth=10, min_samples_leaf=6, max_features=0.5, n_estimators=200 |
 
-### Holdout Test Performance at OOF-Optimized Thresholds (`n = 200`)
+
+### Final Holdout Test Performance at OOF-Optimized Thresholds (n = 200)
 
 | Tuned Model Pipeline | Threshold | Accuracy | Precision | Recall | F1-Score | F2-Score | ROC-AUC | PR-AUC | Brier Score | TP / FP / TN / FN |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -139,8 +146,54 @@ To prevent data leakage and diagnose bias-variance trade-offs, full end-to-end s
 | **Tuned Gradient Boosting** | 0.33 | 0.6350 | 0.3429 | **0.9000** | 0.4966 | 0.6792 | 0.8289 | **0.6136** | 0.1686 | 36 / 69 / 91 / 4 |
 | **Tuned Random Forest** | 0.25 | 0.6900 | 0.3804 | 0.8750 | 0.5303 | **0.6944** | 0.8233 | 0.5438 | **0.1427** | 35 / 57 / 103 / 5 |
 
-### Final Model Selection & Key Insights
-* **Final Selected Production Pipeline:** `Tuned_LogisticRegression` (`C=0.5`, L1 penalty, optimal threshold `0.49`), selected for achieving the highest **Validation ROC-AUC (`0.8286`)**, highest **Validation PR-AUC (`0.5942`)**, and minimal overfitting (**`Overfit_Gap = 0.0123`**).
-* **Impact of Regularization on Tree Ensembles:** Constraining tree depth (`max_depth=2`) and increasing minimum leaf size (`min_samples_leaf=8`) lifted `Tuned_GradientBoosting` holdout **ROC-AUC from `0.7986` to `0.8289`** and **PR-AUC from `0.4704` to `0.6136`**.
-* **Business Threshold Flexibility:** Depending on bank risk appetite, deploying `Tuned_LogisticRegression` at threshold **`0.49`** provides balanced screening (**75.0% Recall**, **75.0% Accuracy**), whereas deploying `Tuned_GradientBoosting` at threshold **`0.33`** maximizes default capture (**90.0% Recall**, catching **36 of 40** defaulters).
+* **Final Selected Production Pipeline:** `Tuned_LogisticRegression (C=0.5, L1 penalty, threshold 0.49)`, selected for highest **Validation ROC-AUC (0.8286)**, highest **Validation PR-AUC (0.5942)**, and minimal overfitting **(Overfit_Gap = 0.0123)**. See Model Card & Explainability Report for full details.
+
+## 7. Repository Structure & How to Reproduce
+```text
+loan-defaulter-prediction/
+├── README.md                          # Project overview, sprint summaries & documentation index
+├── eda.ipynb                          # Sprint 2: Exploratory Data Analysis notebook
+├── requirements.txt                   # Python dependencies
+├── main.py                            # End-to-end training, tuning & validation entry point
+├── data/
+│   ├── loan_default_data.csv          # Raw synthetic dataset (1,000 rows, 8 columns)
+│   └── processed/                     # Stratified, scaled & feature-selected CSV splits
+├── src/
+│   ├── __init__.py
+│   ├── preprocessing.py               # Sprint 3 Issue 1: Data cleaning & ColumnTransformer
+│   ├── feature_engineering.py         # Sprint 3 Issue 2: Domain features & selection
+│   ├── models.py                      # Sprint 4 Issue 1: Baseline benchmark models
+│   ├── advanced_models.py             # Sprint 4 Issue 2: Bagging & Boosting comparison
+│   └── model_optimization.py          # Sprint 5 Issue 1: Fold-safe GridSearchCV & threshold tuning
+├── documentation/                     # Sprint 6: Comprehensive technical & deployment docs
+│   ├── api_documentation.md           # Module & REST inference API specification
+│   ├── model_explanation.md           # Model card, feature drivers & threshold analysis
+│   ├── deployment_guide.md            # Production setup, scoring snippets & MLOps monitoring
+│   └── project_report.md              # Executive capstone summary across Sprints 1–6
+├── models/                            # Saved end-to-end .joblib pipelines & metadata JSON
+└── reports/                           # Saved CSV/JSON evaluation & tuning reports
+```
+
+## Steps to Reproduce
+
+1. **Install Dependencies:** pip install -r requirements.txt
+2. **Run the End-to-End Pipeline:** python main.py
+3. **Generated Artifacts:**
+
+	* `models/final_optimized_model.joblib & final_model_metadata.json:` Deployable end-to-end pipeline and optimal 0.49 decision threshold.
+
+	* `reports/sprint5_cv_tuning_summary.csv, sprint5_test_tuned_thresh.csv, & sprint5_optimization_report.json:` Cross-validation, overfitting gap, and holdout test reports.
+
+## 8. Key References & Industry Standards
+
+1. **Basel Committee on Banking Supervision (BCBS):** Studies on the Validation of Internal Rating Systems — Standards for Probability of Default (PD) modeling, discriminatory power, and calibration.
+
+2. **Breiman, L. (2001):** Random Forests, Machine Learning, 45(1), 5–32.
+
+3. **Friedman, J. H. (2001):** Greedy Function Approximation: A Gradient Boosting Machine, Annals of Statistics, 29(5), 1189–1232.
+
+4. **Siddiqi, N. (2017):** Intelligent Credit Scoring: Building and Implementing Better Credit Risk Scorecards, Wiley & Sons.
+
+
+
 
